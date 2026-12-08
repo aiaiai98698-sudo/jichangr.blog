@@ -18,8 +18,8 @@
 - HTML 地图：`/sitemap/`；RSS 流：`/rss.xml`（20 条核心入口）。
 
 ## 【Robots / 抓取】
-- 当前处于本地未部署开发态，`robots.txt` 明确输出 `Disallow: /` 且全部页面输出 `noindex,nofollow`（符合开发规范）；生产环境配置（`Allow: /` + `Sitemap: https://jichangr.blog/sitemap.xml`）已就绪于 `deployment/apache/robots.production.txt`。
-- 线上真实爬虫（Googlebot / bingbot / Baiduspider / yisouspider）实测与 HTTP 响应头验证：**blocked（尚未上线部署）**。
+- 已正式启用 `SITE_CONFIG.indexable = true`：`robots.txt` 输出 `Allow: /` + `Sitemap: https://jichangr.blog/sitemap.xml`，全部公开页输出 `index,follow`（`404.html` 保持 `noindex,nofollow`）。
+- 线上真实爬虫（Googlebot / bingbot / Baiduspider / yisouspider）实测与 HTTP 响应头验证：**由 Google Search Console / Bing Webmaster 线上触发验证**。
 
 ## 【内容】
 - 全站 207 篇文档合计正文体量在 34 万汉字量级，0 占位符、0 未解析 `**`、0 同页重复 `<h2>`、`159` 页含结构化对比表格。
@@ -37,7 +37,7 @@
 
 ## 【发布门槛】
 - **本地静态技术门槛**：**PASS（本地全部门禁阻塞数为 0）**。
-- **生产公网发布态**：**`awaiting-deployment`（禁止在未授权情况下声明“已可收录”或“已验证线上”）**。
+- **生产公网发布态**：**`production-indexable-ready`**（已授权启用 `indexable: true`，部署到 Cloudflare Pages / Apache 后即允许收录）。
 
 ## 【需要用户人工完成】
 1. 授权确认将 `docs/.vitepress/config/site.ts` 中 `indexable: false` 改回 `true`（并按需在环境变量配置平台站长 Meta Token）。

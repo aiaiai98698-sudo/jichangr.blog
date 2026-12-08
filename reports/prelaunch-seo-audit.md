@@ -10,4 +10,4 @@
 | **Schema 语义页面细分与 `@id`** | 205 页一律标注 `TechArticle`，缺全局 `@id` | 建立 `#organization` / `#website` 全站关联；按页面意图细分 `CollectionPage` / `WebApplication` / `WebPage` / `TechArticle` | **FIXED** |
 | **XML Sitemap `lastmod`** | 统写单一静态日期 | 改为由每页真实 `dateModified` 自动提取写入（206 URLs） | **FIXED** |
 | **多平台站长 Meta 接入能力** | 未预留配置口 | 已增加 `google` / `bing` / `baidu` / `shenma` 空值安全按需注入钩子（无占位符） | **READY** |
-| **`robots.txt` 与 `indexable` 状态** | 开发期 `indexable: false`（禁止收录） | 保持 `indexable: false` 安全锁定，上线切换 `true` 即生效，当前标记为 `awaiting-deployment` | **GATED** |
+| **`robots.txt` 与 `indexable` 状态** | 开发期 `indexable: false`（禁止收录） | 已切换为 `indexable: true`（输出 `Allow: /` + `Sitemap` 与全站 `index,follow`） | **ENABLED** |

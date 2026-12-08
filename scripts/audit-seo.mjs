@@ -3,6 +3,8 @@ import path from 'node:path'
 
 const ROOT = process.cwd()
 const DIST = path.join(ROOT, 'docs', '.vitepress', 'dist')
+const siteTs = fs.readFileSync(path.join(ROOT, 'docs', '.vitepress', 'config', 'site.ts'), 'utf8')
+const isIndexable = (siteTs.match(/indexable:\s*(true|false)/)?.[1] || 'false') === 'true'
 
 function collectHtml(dir, list = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
@@ -51,9 +53,14 @@ for (const file of files) {
     canonicals.add(canonical)
   }
 
-  // Since indexable:false in dev phase, verify noindex,nofollow
-  if (robots !== 'noindex,nofollow') {
-    errors.push(`${rel}: expected robots "noindex,nofollow" in dev phase, got "${robots}"`)
+  // Verify robots meta dynamically against SITE_CONFIG.indexable (404 always noindex)
+  const expectedRobots = rel.endsWith('404.html')
+    ? 'noindex,nofollow'
+    : isIndexable
+      ? 'index,follow'
+      : 'noindex,nofollow'
+  if (robots !== expectedRobots) {
+    errors.push(`${rel}: expected robots "${expectedRobots}" (indexable=${isIndexable}), got "${robots}"`)
   }
 
   // Validate JSON-LD parseable
@@ -83,6 +90,21 @@ for (const reqFile of ['sitemap.xml', 'robots.txt', 'rss.xml', '404.html', 'page
   }
 }
 
+// Validate robots.txt matches indexable mode
+const robotsTxt = fs.existsSync(path.join(DIST, 'robots.txt'))
+  ? fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8')
+  : ''
+if (isIndexable) {
+  if (!robotsTxt.includes('Allow: /') || /Disallow:\s*\//i.test(robotsTxt)) {
+    errors.push('robots.txt must Allow: / and not Disallow: / when indexable=true')
+  }
+  if (!robotsTxt.includes('Sitemap: https://jichangr.blog/sitemap.xml')) {
+    errors.push('robots.txt missing Sitemap directive when indexable=true')
+  }
+} else if (!robotsTxt.includes('Disallow: /')) {
+  errors.push('robots.txt must Disallow: / when indexable=false')
+}
+
 // Check no private reference/research/internal MD or reports leaked into dist
 for (const leaked of ['DATA-AUDIT.md', 'SITE-DNA.md', 'QA-REPORT.md', 'Preventive_SEO_Audit_Report.md', 'reference', 'reports', 'research/keyword-research.csv']) {
   if (fs.existsSync(path.join(DIST, leaked))) {
@@ -95,4 +117,4 @@ if (errors.length > 0) {
   process.exit(1)
 }
 
-console.log(`[audit-seo] PASSED: ${files.length} HTML pages have unique Title/Description/Canonical, valid JSON-LD, indexable=false respected, and zero internal leaks.`)
+console.log(`[audit-seo] PASSED: ${files.length} HTML pages have unique Title/Description/Canonical, valid JSON-LD, indexable=${isIndexable} respected, and zero internal leaks.`)

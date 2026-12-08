@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/Pagefind-1.6.0%20(zh--cn)-176C83?style=flat-square" alt="Pagefind 1.6.0 zh-cn" />
   <img src="https://img.shields.io/badge/Pages-207%20HTML%20(340k%2B%20CJK)-183A46?style=flat-square" alt="207 HTML Pages" />
   <img src="https://img.shields.io/badge/Audits-9%2F9%20Passing-2E7D32?style=flat-square" alt="Audits 9/9 Passing" />
-  <img src="https://img.shields.io/badge/Indexable-false%20(Pre--launch)-EB8D6E?style=flat-square" alt="Indexable false Pre-launch" />
+  <img src="https://img.shields.io/badge/Indexable-true%20(Production)-2E7D32?style=flat-square" alt="Indexable true Production" />
 </p>
 
 <p>
@@ -27,7 +27,7 @@
   <a href="#仓库目录结构">目录结构</a> •
   <a href="#快速开始">快速开始</a> •
   <a href="#自动化验证与-seo-门禁">自动化验证</a> •
-  <a href="#apache-静态部署与上线开关">静态部署</a>
+  <a href="#静态部署与搜索引擎配置">静态部署</a>
 </p>
 
 </div>
@@ -104,6 +104,7 @@ jichangr.blog/
 │   │   ├── config/site.ts               # 核心站点配置（域名、导航结构、indexable 安全阀、站点验证码接口）
 │   │   └── theme/                       # Fusion Canvas 自定义 Vue 3 主题、21 个业务组件 + 10 个决策工具
 │   ├── public/
+│   │   ├── _headers                     # Cloudflare Pages 安全响应头与静态缓存规则
 │   │   ├── brand/                       # 原创 SVG 品牌标识体系（logo、mark、favicon、og-default）
 │   │   ├── diagrams/                    # 3 张原创技术原理 SVG 图表
 │   │   ├── evidence/                    # 24 张按日期批次归档的只读原始测试/解锁图片
@@ -179,19 +180,17 @@ npm run verify
 
 ---
 
-## Apache 静态部署与上线开关
+## 静态部署与搜索引擎配置
 
-> [!WARNING]
-> **开发阶段索引安全阀处于锁定状态 (`indexable: false`)**：  
-> 当前 [docs/.vitepress/config/site.ts](./docs/.vitepress/config/site.ts) 中的 `SITE_CONFIG.indexable` 为 `false`，构建产物默认输出 `robots.txt` (`Disallow: /`) 与全站 `noindex,nofollow`，确保预发布镜像不被搜索引擎提前抓取。
+> [!NOTE]
+> **生产收录开关已启用 (`SITE_CONFIG.indexable = true`)**：  
+> 当前 [docs/.vitepress/config/site.ts](./docs/.vitepress/config/site.ts) 中的 `SITE_CONFIG.indexable` 为 `true`，构建产物会生成 `robots.txt`（`Allow: /` + `Sitemap: https://jichangr.blog/sitemap.xml`）与全站公开页 `index,follow`（`404.html` 保持 `noindex,nofollow`）。
 
-正式生产上线操作指南见 [deployment/apache/DEPLOY-GUIDE.md](./deployment/apache/DEPLOY-GUIDE.md) 与 [reports/search-platform-setup.md](./reports/search-platform-setup.md)：
+本项目支持 **Cloudflare Pages** 与 **Apache** 两种静态托管方式：
 
-1. 确认服务器 HTTPS 与 `https://jichangr.blog` 解析生效后，将 `SITE_CONFIG.indexable` 切换为 `true`。
-2. （可选）按需通过环境变量注入站长平台验证码（零占位符设计，未设置时不渲染对应 Meta）：
-   - `SITE_VERIFY_GOOGLE` / `SITE_VERIFY_BING` / `SITE_VERIFY_BAIDU` / `SITE_VERIFY_SHENMA`
-3. 重新执行 `npm run verify`，确认 `dist/robots.txt` 与 HTML Meta 已切换为允许抓取状态。
-4. 仅部署 `docs/.vitepress/dist/` 与 `deployment/apache/.htaccess`（参照 `deployment/apache/jichangr.blog.conf` 配置 VirtualHost）；**严禁将 `data/`、`reference/`、`research/`、`reports/` 等源码及内部台账上传至 Web 根目录**。
+- **Cloudflare Pages**（推荐）：直接连接本仓库，构建命令填写 `npm run build`，输出目录填写 `docs/.vitepress/dist`，环境变量设置 `NODE_VERSION=22`；[docs/public/_headers](./docs/public/_headers) 会自动生效为响应头与缓存策略。
+- **Apache 静态部署**：参照 [deployment/apache/DEPLOY-GUIDE.md](./deployment/apache/DEPLOY-GUIDE.md) 仅部署 `docs/.vitepress/dist/` 与 `deployment/apache/.htaccess`（参照 `deployment/apache/jichangr.blog.conf` 配置 VirtualHost）；**严禁将 `data/`、`reference/`、`research/`、`reports/` 等源码及内部台账上传至 Web 根目录**。
+- **站长平台验证（可选环境变量）**：可通过 `SITE_VERIFY_GOOGLE` / `SITE_VERIFY_BING` / `SITE_VERIFY_BAIDU` / `SITE_VERIFY_SHENMA` 注入验证码（零占位符设计，未设置时不输出对应 Meta），详见 [reports/search-platform-setup.md](./reports/search-platform-setup.md)。
 
 ---
 

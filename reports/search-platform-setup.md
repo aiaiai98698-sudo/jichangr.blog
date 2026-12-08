@@ -1,6 +1,6 @@
 # 多搜索引擎接入与验证人工操作清单（Search Platform Setup）
 
-> **当前状态**：站点处于本地验证完成状态（`SITE_CONFIG.indexable = false`），尚未开展生产域名部署，**所有外部提交均未执行**。已在 [site.ts](../docs/.vitepress/config/site.ts) 与 [config.ts](../docs/.vitepress/config.ts) 预留零占位符的多平台验证接口（通过环境变量 `SITE_VERIFY_GOOGLE` / `SITE_VERIFY_BING` / `SITE_VERIFY_BAIDU` / `SITE_VERIFY_SHENMA` 注入）。
+> **当前状态**：站点处于 `SITE_CONFIG.indexable = true` 状态（已正式开放搜索引擎抓取与收录）。已在 [site.ts](../docs/.vitepress/config/site.ts) 与 [config.ts](../docs/.vitepress/config.ts) 预留零占位符的多平台验证接口（通过环境变量 `SITE_VERIFY_GOOGLE` / `SITE_VERIFY_BING` / `SITE_VERIFY_BAIDU` / `SITE_VERIFY_SHENMA` 注入）。
 
 ## 一、正式上线前后人工切换总览
 

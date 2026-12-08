@@ -19,7 +19,7 @@ export const SITE_CONFIG = {
   subtitle: '从机场推荐到客户端兼容，从网络线路到 AI 办公。',
   description:
     '机场融 JichangR 是全场景网络服务评测、跨平台客户端兼容性与网络技术知识平台，整合 33 家机场品牌档案、24 款全平台代理客户端、实测截图实验室与消费决策工具。',
-  indexable: false, // 开发阶段保持 false；正式上线经用户授权切换为 true
+  indexable: true, // 已获授权正式开放搜索引擎收录
   siteVerification: {
     google: '',
     bing: '',

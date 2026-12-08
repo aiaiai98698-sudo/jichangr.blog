@@ -273,9 +273,11 @@ const progressObj = {
   project: '机场融 JichangR',
   domain: SITE_DOMAIN,
   domainSource: 'docs/.vitepress/config/site.ts -> SITE_CONFIG.domain',
-  stage: isIndexable ? 'ready-for-production-deploy' : 'awaiting-deployment',
+  stage: isIndexable ? 'production-indexable-ready' : 'awaiting-deployment',
   localChecks: blockers.length === 0 ? 'local-pass' : 'local-fail',
-  onlineChecks: 'blocked (local dev preview only; production domain deployment not authorized)',
+  onlineChecks: isIndexable
+    ? 'production indexable=true enabled; verify Cloudflare Pages live deployment & GSC sitemap fetch'
+    : 'blocked (local dev preview only; production domain deployment not authorized)',
   platformChecks: 'not-run (awaiting domain DNS & Search Console/Webmaster verification tokens)',
   lastUpdated: '2026-12-08',
   metrics: summary
@@ -289,7 +291,7 @@ fs.writeFileSync(
 
 const setupMd = `# 多搜索引擎接入与验证人工操作清单（Search Platform Setup）
 
-> **当前状态**：站点处于本地验证完成状态（\`SITE_CONFIG.indexable = false\`），尚未开展生产域名部署，**所有外部提交均未执行**。已在 [site.ts](../docs/.vitepress/config/site.ts) 与 [config.ts](../docs/.vitepress/config.ts) 预留零占位符的多平台验证接口（通过环境变量 \`SITE_VERIFY_GOOGLE\` / \`SITE_VERIFY_BING\` / \`SITE_VERIFY_BAIDU\` / \`SITE_VERIFY_SHENMA\` 注入）。
+> **当前状态**：站点处于 \`SITE_CONFIG.indexable = ${isIndexable}\` 状态（${isIndexable ? '已正式开放搜索引擎抓取与收录' : '尚未开展生产域名部署，开发期禁用收录'}）。已在 [site.ts](../docs/.vitepress/config/site.ts) 与 [config.ts](../docs/.vitepress/config.ts) 预留零占位符的多平台验证接口（通过环境变量 \`SITE_VERIFY_GOOGLE\` / \`SITE_VERIFY_BING\` / \`SITE_VERIFY_BAIDU\` / \`SITE_VERIFY_SHENMA\` 注入）。
 
 ## 一、正式上线前后人工切换总览
 
@@ -323,7 +325,7 @@ const auditMd = `# 上线前 SEO 基线与修复前后对照审计（Pre-Launch 
 | **Schema 语义页面细分与 \`@id\`** | 205 页一律标注 \`TechArticle\`，缺全局 \`@id\` | 建立 \`#organization\` / \`#website\` 全站关联；按页面意图细分 \`CollectionPage\` / \`WebApplication\` / \`WebPage\` / \`TechArticle\` | **FIXED** |
 | **XML Sitemap \`lastmod\`** | 统写单一静态日期 | 改为由每页真实 \`dateModified\` 自动提取写入（206 URLs） | **FIXED** |
 | **多平台站长 Meta 接入能力** | 未预留配置口 | 已增加 \`google\` / \`bing\` / \`baidu\` / \`shenma\` 空值安全按需注入钩子（无占位符） | **READY** |
-| **\`robots.txt\` 与 \`indexable\` 状态** | 开发期 \`indexable: false\`（禁止收录） | 保持 \`indexable: false\` 安全锁定，上线切换 \`true\` 即生效，当前标记为 \`awaiting-deployment\` | **GATED** |
+| **\`robots.txt\` 与 \`indexable\` 状态** | 开发期 \`indexable: false\`（禁止收录） | ${isIndexable ? '已切换为 `indexable: true`（输出 `Allow: /` + `Sitemap` 与全站 `index,follow`）' : '保持 `indexable: false` 安全锁定，上线切换 `true` 即生效，当前标记为 `awaiting-deployment`'} | **${isIndexable ? 'ENABLED' : 'GATED'}** |
 `
 fs.writeFileSync(path.join(REPORTS_DIR, 'prelaunch-seo-audit.md'), auditMd, 'utf8')
 
@@ -347,8 +349,8 @@ const finalMd = `# 上线前搜索引擎 SEO 基础设施 V5.0 最终交付报�
 - HTML 地图：\`/sitemap/\`；RSS 流：\`/rss.xml\`（20 条核心入口）。
 
 ## 【Robots / 抓取】
-- 当前处于本地未部署开发态，\`robots.txt\` 明确输出 \`Disallow: /\` 且全部页面输出 \`noindex,nofollow\`（符合开发规范）；生产环境配置（\`Allow: /\` + \`Sitemap: https://jichangr.blog/sitemap.xml\`）已就绪于 \`deployment/apache/robots.production.txt\`。
-- 线上真实爬虫（Googlebot / bingbot / Baiduspider / yisouspider）实测与 HTTP 响应头验证：**blocked（尚未上线部署）**。
+- ${isIndexable ? '已正式启用 `SITE_CONFIG.indexable = true`：`robots.txt` 输出 `Allow: /` + `Sitemap: https://jichangr.blog/sitemap.xml`，全部公开页输出 `index,follow`（`404.html` 保持 `noindex,nofollow`）。' : '当前处于本地未部署开发态，`robots.txt` 明确输出 `Disallow: /` 且全部页面输出 `noindex,nofollow`（符合开发规范）；生产环境配置（`Allow: /` + `Sitemap: https://jichangr.blog/sitemap.xml`）已就绪于 `deployment/apache/robots.production.txt`。'}
+- 线上真实爬虫（Googlebot / bingbot / Baiduspider / yisouspider）实测与 HTTP 响应头验证：**${isIndexable ? '由 Google Search Console / Bing Webmaster 线上触发验证' : 'blocked（尚未上线部署）'}**。
 
 ## 【内容】
 - 全站 207 篇文档合计正文体量在 34 万汉字量级，0 占位符、0 未解析 \`**\`、0 同页重复 \`<h2>\`、\`159\` 页含结构化对比表格。
@@ -366,7 +368,7 @@ const finalMd = `# 上线前搜索引擎 SEO 基础设施 V5.0 最终交付报�
 
 ## 【发布门槛】
 - **本地静态技术门槛**：**PASS（本地全部门禁阻塞数为 ${blockers.length}）**。
-- **生产公网发布态**：**\`awaiting-deployment\`（禁止在未授权情况下声明“已可收录”或“已验证线上”）**。
+- **生产公网发布态**：**\`${isIndexable ? 'production-indexable-ready' : 'awaiting-deployment'}\`**（${isIndexable ? '已授权启用 `indexable: true`，部署到 Cloudflare Pages / Apache 后即允许收录' : '禁止在未授权情况下声明“已可收录”或“已验证线上”'}）。
 
 ## 【需要用户人工完成】
 1. 授权确认将 \`docs/.vitepress/config/site.ts\` 中 \`indexable: false\` 改回 \`true\`（并按需在环境变量配置平台站长 Meta Token）。

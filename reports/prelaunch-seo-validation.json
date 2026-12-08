@@ -2,7 +2,7 @@
   "generatedAt": "2026-12-08",
   "summary": {
     "domain": "https://jichangr.blog",
-    "indexable": false,
+    "indexable": true,
     "totalHtmlPages": 207,
     "sitemapUrls": 206,
     "canonicalErrors": 0,
