@@ -1,0 +1,13 @@
+from_url,to_url,anchor_type,purpose
+/,/recommend/,navigation_and_pillar,核心机场推荐流量承接
+/,/research/guangsuyun/,flagship_review,第一主推品牌深度评测
+/,/compatibility/,brand_differentiator,跨平台客户端兼容性查询
+/recommend/,/research/guangsuyun/,editorial_pick,推荐指南导流至详细证据评测
+/research/guangsuyun/,/pricing/guangsuyun/,pricing_detail,7档完整套餐与折扣周期分析
+/research/guangsuyun/,/compatibility/guangsuyun/,compatibility_detail,自研客户端与Clash/Shadowrocket兼容专题
+/research/guangsuyun/,/offers/guangsuyun/,commercial_transfer,透明披露商业转达页
+/fusion/multi-device/,/tools/multi-device-checklist/,interactive_tool,多设备消费核查清单
+/fusion/ai-office/,/lab/guangsuyun/,evidence_source,查看AI实测截图与局限条件
+/clients/clash-verge-rev/,/network/cores/mihomo-singbox-xray/,entity_knowledge,客户端内核与协议依赖说明
+/pricing/ranking/,/tools/unit-cost-calculator/,interactive_tool,独立计算周期与一次性单位流量成本
+/intel/,/brands/,archive_filter,查询历史档案品牌与风险提示

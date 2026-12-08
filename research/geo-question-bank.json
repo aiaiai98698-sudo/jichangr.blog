@@ -1,0 +1,282 @@
+[
+  {
+    "id": "q-01",
+    "question": "光速云支持 Clash Verge Rev 吗？",
+    "targetUrl": "/compatibility/guangsuyun/",
+    "answerFirst": "品牌资料明确支持 Clash 第三方订阅导入，可使用基于 Mihomo 内核的 Clash Verge Rev 导入订阅；需注意 8/19 电信测试节点曾出现 AnyTLS 协议，建议保持客户端与内核更新至新版。",
+    "evidenceStatus": "vendor_reported + measured_protocol"
+  },
+  {
+    "id": "q-02",
+    "question": "光速云支持 Shadowrocket（小火箭）吗？",
+    "targetUrl": "/compatibility/guangsuyun/",
+    "answerFirst": "支持。光速云品牌资料明确列明提供 Clash 与 Shadowrocket 第三方订阅导入，同时提供自研客户端供选择。",
+    "evidenceStatus": "vendor_reported"
+  },
+  {
+    "id": "q-03",
+    "question": "光速云一年多少钱？99元套餐每月多少流量？",
+    "targetUrl": "/pricing/guangsuyun/",
+    "answerFirst": "光速云轻量版年付实付 99 元/年，每月提供 69GB 流量（折合约 8.25 元/月，按年支付，资料记载不打折）。另有极速版 25 元/月（168GB）等周期档位与 147 元 247GB 一次性永久套餐。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-04",
+    "question": "自研客户端和第三方客户端有什么区别？",
+    "targetUrl": "/clients/proprietary-vs-third-party/",
+    "answerFirst": "自研客户端主打账号登录即用、免去导入订阅配置门槛，适合新手；第三方客户端（如 Clash Verge Rev、Shadowrocket）支持自定义分流规则、多订阅合并与跨品牌迁移，更适合多设备或高阶分流需求。",
+    "evidenceStatus": "editorial_knowledge"
+  },
+  {
+    "id": "q-05",
+    "question": "同一个机场能否在 Windows 和 iPhone 上同时使用？",
+    "targetUrl": "/fusion/windows-iphone/",
+    "answerFirst": "取决于品牌是否提供多平台客户端或通用订阅，以及具体套餐的同时在线设备数限制。部分品牌虽标称不限设备安装，但仍可能限制并发 IP 或严格限制同时在线数量。",
+    "evidenceStatus": "editorial_knowledge"
+  },
+  {
+    "id": "q-06",
+    "question": "支持 VLESS 协议是否代表支持所有第三方客户端？",
+    "targetUrl": "/compatibility/protocols-cores/",
+    "answerFirst": "不代表。已停更的原版 Clash 内核、老旧客户端或部分仅支持传统 SS/VMess 的软件（如 Potatso）无法识别 VLESS；必须选用 Mihomo、Xray 或 sing-box 内核且版本匹配的客户端。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-07",
+    "question": "不限设备是不是等于不限同时在线？",
+    "targetUrl": "/compatibility/device-limits/",
+    "answerFirst": "不一定。“不限设备”有时仅指不绑定硬件数量或允许在多台设备上保留配置，而服务商仍可能通过同时在线连接数或 IP 并发风控进行限制；下单前需核对具体条款。",
+    "evidenceStatus": "editorial_knowledge"
+  },
+  {
+    "id": "q-08",
+    "question": "为什么订阅导入成功后仍可能无法连接？",
+    "targetUrl": "/support/node-timeout/",
+    "answerFirst": "常见原因包括：设备本地系统时间误差过大（影响 TLS/VMess）、客户端内核未支持节点所用新协议（如 AnyTLS/Hysteria 2）、系统代理未接管或 DNS 解析污染、节点本身处于维护或异常状态。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-09",
+    "question": "不同操作系统的客户端有什么核心区别？",
+    "targetUrl": "/clients/",
+    "answerFirst": "桌面端（Windows/macOS/Linux）通常在系统代理与 TUN 虚拟网卡模式间切换；Android 基于单一 VPN Service；iOS 受生态限制多需外区 App Store 购买或下载；OpenWrt 软路由则依赖防火墙后端与网关透明代理。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-10",
+    "question": "多设备用户每月需要多少流量？",
+    "targetUrl": "/tools/traffic-calculator/",
+    "answerFirst": "纯文字办公与网页检索通常月均 30–60GB 即可；若包含跨端高频 AI 文件上传、4K 流媒体观看或大文件同步，往往需要 150GB–500GB/月以上，可使用本站流量需求计算器按设备与时长估算。",
+    "evidenceStatus": "editorial_knowledge"
+  },
+  {
+    "id": "q-11",
+    "question": "光速云和飞猫云在客户端方式上有什么区别？",
+    "targetUrl": "/compare/guangsuyun-vs-flycat/",
+    "answerFirst": "光速云采取“自研客户端 + Clash/Shadowrocket 第三方订阅”双支持模式；飞猫云主打专属客户端下载登录即用，现存资料未明确开放第三方订阅链接。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-12",
+    "question": "AI 办公更需要高下载速度还是低延迟与稳定性？",
+    "targetUrl": "/fusion/ai-office/",
+    "answerFirst": "日常对话与代码补全更敏感于低丢包率、稳定的长连接（减少 SSE 流式中断）以及符合平台风控的落地 IP 地区；只有在频繁上传大型文件/数据集时，上行带宽才成为瓶颈。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-13",
+    "question": "IEPL 与 IPLC 专线有什么区别？",
+    "targetUrl": "/network/lines/iepl-vs-iplc/",
+    "answerFirst": "IPLC 通常指点对点国际专线租用电路，IEPL 则基于以太网承载国际二层专线传输，两者均旨在绕开拥塞公网国际出口；但对终端用户而言，实际体验仍高度受限于入口容量、并发负载与落地质量。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-14",
+    "question": "为什么历史测速截图不能代表当前网络体验？",
+    "targetUrl": "/lab/speedtest-methodology/",
+    "answerFirst": "单日单点测速仅证明测试当时特定后端带宽（如珠海联通 5Gbps/9Gbps）与特定时段的瞬时状态，无法证明晚高峰拥塞、跨运营商差异或数月后的线路运维变化。",
+    "evidenceStatus": "methodology"
+  },
+  {
+    "id": "q-15",
+    "question": "如何判断机场评测是否有真实证据？",
+    "targetUrl": "/methodology/",
+    "answerFirst": "核查评测是否明确标注测试时间、测试工具与版本、本地宽带运营商、并发线程、原始节点差异（包括 0B 失败节点）以及区分厂商宣传与独立实测。",
+    "evidenceStatus": "methodology"
+  },
+  {
+    "id": "q-16",
+    "question": "快狸支持 Clash 和 Shadowrocket 吗？",
+    "targetUrl": "/research/kuaili/",
+    "answerFirst": "属于条件性支持：快狸资料明确标注 Clash、Shadowrocket 仅限一次性订阅，常规月付/年付套餐主要引导使用自研客户端。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-17",
+    "question": "隐形人、SOGO云、Firefly 等专属客户端机场能用 Clash 吗？",
+    "targetUrl": "/recommend/proprietary-client/",
+    "answerFirst": "根据当前档案，隐形人、SOGO云、Firefly、灵猫网络、闪跃、全球云均注明采用专属客户端登录即用且不提供第三方订阅链接，无法直接导入 Clash。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-18",
+    "question": "光速云 147 元套餐是每月 247GB 吗？",
+    "targetUrl": "/pricing/guangsuyun/",
+    "answerFirst": "不是。致敬斯诺克 147 永久套餐为一次性付费 147 元，包含 247GB 总流量（用完为止，非每月重置）。此外，“永久/不限时”属于计费过期规则，不代表服务商永久运营承诺。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-19",
+    "question": "光速云在测试中全部节点都能解锁 ChatGPT 和 Gemini 吗？",
+    "targetUrl": "/lab/guangsuyun/",
+    "answerFirst": "不能。2026-08-19 实测截图显示：香港 SS 节点对 OpenAI 多显示“仅APP(HK)”且 Gemini 多数失败；新加坡/马来西亚/土耳其解锁 Gemini 较多；新加坡和台湾在珠海联通单线程测试中出现 YouTube 送中(CN)。",
+    "evidenceStatus": "measured"
+  },
+  {
+    "id": "q-20",
+    "question": "为什么极速客户端界面下有时看不到节点在用什么协议？",
+    "targetUrl": "/clients/",
+    "answerFirst": "专属客户端通常隐藏底层节点协议与路由细节；若使用第三方客户端（如 Clash Verge Rev/v2rayN），则可在节点信息中直接查看 Shadowsocks、VLESS、Trojan、AnyTLS 等实际协议。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-21",
+    "question": "OpenWrt 软路由选 OpenClash、PassWall2 还是 Nikki？",
+    "targetUrl": "/clients/openwrt/",
+    "answerFirst": "三者取决于固件版本与订阅格式：OpenClash 生态最广适配 Clash YAML；PassWall2 适合 Xray/sing-box 节点列表；Nikki 基于 Mihomo 轻量设计但明确要求 OpenWrt 24.10 及以上版本。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-22",
+    "question": "NekoBox 安卓端从哪里下载才安全？",
+    "targetUrl": "/clients/nekobox/",
+    "answerFirst": "资料与官方项目明确警告：Google Play 上同名应用已被第三方控制，切勿在 Google Play 下载，应仅从官方 GitHub 仓库 Releases 获取并注意其维护资源有限的提示。",
+    "evidenceStatus": "vendor_reported"
+  },
+  {
+    "id": "q-23",
+    "question": "Mihomo Party 现在还适合做首选客户端吗？",
+    "targetUrl": "/clients/mihomo-party/",
+    "answerFirst": "应谨慎对待。资料提醒需单独核实其项目维护状态，不宜未经核实就标记为持续更新的首选，目前更适合用于历史教程与配置迁移。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-24",
+    "question": "为什么同一机场在不同地区的宽带下测速差距很大？",
+    "targetUrl": "/lab/guangsuyun/",
+    "answerFirst": "从光速云 2026-08-19 长沙电信、广西移动、河北联通同日三网截图即可看出：河北联通出现多节点 HTTPS 延迟达 1200ms+，而同日长沙电信香港专线仅 80–110ms，体现了三网入口与回程差异。",
+    "evidenceStatus": "measured"
+  },
+  {
+    "id": "q-25",
+    "question": "年付折合 8.25 元/月可以按月只付 8.25 元吗？",
+    "targetUrl": "/pricing/yearly/",
+    "answerFirst": "不能。折合月价是将年付总价 99 元除以 12 个月的结果，下单时仍需一次性支付 99 元。",
+    "evidenceStatus": "pricing_rule"
+  },
+  {
+    "id": "q-26",
+    "question": "大佬云、闪电鼠、云界线、榴莲云、环球梯有什么区别？",
+    "targetUrl": "/compare/budget-5-6-tier/",
+    "answerFirst": "这 5 家档案均记载年付折合约 5.6 元/月 60GB/月、IEPL、自研+第三方支持且均缺少完整公开套餐表，其中榴莲云尚未统一提供协议类型。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-27",
+    "question": "微风网络到底是 7 元/月还是 137 元/年？",
+    "targetUrl": "/research/weifeng/",
+    "answerFirst": "旧摘要曾出现 7 元/50GB 记录，但现行详细套餐表最小年付为清风 137 元/年（100GB/月，折合 11.42 元/月），月付乘风 27 元/200GB。",
+    "evidenceStatus": "conflict_resolved"
+  },
+  {
+    "id": "q-28",
+    "question": "小明 Cloud 20 元年付套餐是每月 600GB 吗？",
+    "targetUrl": "/research/xiaoming/",
+    "answerFirst": "不是。资料明确标注 365天-600G（20元）与 365天-2000G（40元）为全年总流量，而非每月重置 600GB。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-29",
+    "question": "唯兔云 14.9 元套餐随时都能买到吗？",
+    "targetUrl": "/research/weituyun/",
+    "answerFirst": "不一定。14.9 元/100GB 在资料中明确标注为“节假日限时开启”，年付 79.9 元标注为“限量款”，常规月付普通版为 19.90 元/150GB。",
+    "evidenceStatus": "user_supplied"
+  },
+  {
+    "id": "q-30",
+    "question": "宇宙云、灵动云、浪网、边缘节点为什么不在推荐榜？",
+    "targetUrl": "/intel/",
+    "answerFirst": "这 4 家均为 2026-08-09 历史归档品牌，尚未核实当前官网运营状态与在售有效性，故隔离为历史档案不参与推荐与价格排行。",
+    "evidenceStatus": "historical"
+  },
+  {
+    "id": "q-31",
+    "question": "macOS 苹果电脑下载 Clash Verge Rev 要注意什么？",
+    "targetUrl": "/clients/macos/",
+    "answerFirst": "需根据 Mac 芯片选择 Apple Silicon (arm64/M系列) 或 Intel (x86_64) 安装包，以免架构不匹配无法启动或性能下降。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-32",
+    "question": "iOS 上 Shadowrocket 和 Stash 怎么选？",
+    "targetUrl": "/clients/ios/",
+    "answerFirst": "Shadowrocket 协议最全且支持 Base64/Conf 多种格式；Stash 高度兼容 Clash YAML 策略组与覆写，适合桌面 Clash 用户无缝迁移。两者均需外区 App Store 付费购买。",
+    "evidenceStatus": "editorial_knowledge"
+  },
+  {
+    "id": "q-33",
+    "question": "为什么需要关注节点中的 0B 或 KB 级异常数据？",
+    "targetUrl": "/lab/",
+    "answerFirst": "0B 或 KB 级节点表明单次探测时存在个别节点失效或限流。本站坚持保留原始图内异常节点，不为美化结论而删改数据。",
+    "evidenceStatus": "methodology"
+  },
+  {
+    "id": "q-34",
+    "question": "如何计算一次性流量套餐的单位成本？",
+    "targetUrl": "/tools/unit-cost-calculator/",
+    "answerFirst": "一次性套餐需以实付总价除以一次性总流量得出元/GB，且不可与每月重置的包月套餐直接混入同一排行榜比较。",
+    "evidenceStatus": "pricing_rule"
+  },
+  {
+    "id": "q-35",
+    "question": "Linux 没有图形桌面怎么用机场？",
+    "targetUrl": "/clients/linux/",
+    "answerFirst": "可使用 v2rayA（提供 Web 管理界面与透明代理）或官方 sing-box 命令行服务。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-36",
+    "question": "为什么开启系统代理后终端 git 或 AI CLI 还是直连超时？",
+    "targetUrl": "/support/system-proxy-vs-tun/",
+    "answerFirst": "命令行工具默认不读取系统 HTTP 代理，需开启客户端的 TUN 虚拟网卡模式或显式配置终端代理环境变量。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-37",
+    "question": "可信云 8/11 测速图为什么标注了日期复核？",
+    "targetUrl": "/research/kexinyun/",
+    "answerFirst": "该截图底部仅清晰显示 15:32:35 时间，完整日历年份未完全露出，按批次暂记 2026-08-11 并保留 review-required 状态。",
+    "evidenceStatus": "evidence_audit"
+  },
+  {
+    "id": "q-38",
+    "question": "无忧链接到底支不支持第三方订阅？",
+    "targetUrl": "/research/wuyoulink/",
+    "answerFirst": "档案中存在冲突：旧汇总曾提第三方订阅，正文则主打专属客户端登录即用，购买前建议先核实客服口径。",
+    "evidenceStatus": "conflict_resolved"
+  },
+  {
+    "id": "q-39",
+    "question": "为什么 1 倍流量倍率很重要？",
+    "targetUrl": "/network/metrics/speed-bandwidth-multiplier/",
+    "answerFirst": "若节点标注 2 倍或 3 倍倍率，消耗 10GB 实际流量会扣减 20GB–30GB 账户额度；1 倍流量则按 1:1 扣除。",
+    "evidenceStatus": "technical_fact"
+  },
+  {
+    "id": "q-40",
+    "question": "Telegram @XXFF555333 是某家机场的官方客服吗？",
+    "targetUrl": "/contact/",
+    "answerFirst": "不是。@XXFF555333 是本站「机场融 JichangR」编辑部联系通道，用于内容纠错与网站事务沟通，并非任何被推广机场的官方客服。",
+    "evidenceStatus": "disclosure"
+  }
+]

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
+  <rect width="920" height="400" rx="18" fill="#FAFCFD" stroke="#D6E4E9" stroke-width="1.5"/>
+  <rect x="24" y="20" width="872" height="46" rx="10" fill="#152831"/>
+  <text x="44" y="49" fill="#FFFFFF" font-size="16" font-weight="700">多设备并发陷阱排雷：家庭软路由 + 手机端“双重隧道套娃”vs SSID 自动协同</text>
+  <text x="876" y="48" text-anchor="end" fill="#9BC3CF" font-size="12">机场融 JichangR 融合架构图</text>
+
+  <!-- Top Row: Wrong Double VPN -->
+  <rect x="28" y="84" width="864" height="140" rx="14" fill="#FFF5F2" stroke="#EB8D6E" stroke-width="1.5"/>
+  <text x="48" y="112" fill="#A04022" font-size="14.5" font-weight="700">✗ 错误做法：家里 OpenWrt 已开透明代理，手机连家里 Wi-Fi 仍开着 Shadowrocket / CMFA（双重套娃死锁）</text>
+
+  <rect x="48" y="132" width="166" height="68" rx="10" fill="#FFFFFF" stroke="#E8B4A6"/>
+  <text x="131" y="160" text-anchor="middle" fill="#183A46" font-size="13" font-weight="700">手机端开启代理</text>
+  <text x="131" y="180" text-anchor="middle" fill="#A04022" font-size="11.5">产生第 1 层加密与 Fake-IP</text>
+
+  <path d="M214 166 L264 166" stroke="#EB8D6E" stroke-width="2.5"/>
+
+  <rect x="266" y="132" width="234" height="68" rx="10" fill="#FFFFFF" stroke="#E8B4A6"/>
+  <text x="383" y="160" text-anchor="middle" fill="#183A46" font-size="13" font-weight="700">OpenWrt 软路由网关</text>
+  <text x="383" y="180" text-anchor="middle" fill="#A04022" font-size="11.5">Nikki / OpenClash 再次强行劫持</text>
+
+  <path d="M500 166 L548 166" stroke="#EB8D6E" stroke-width="2.5"/>
+
+  <rect x="550" y="132" width="320" height="68" rx="10" fill="#FDECE8" stroke="#E0947C"/>
+  <text x="710" y="159" text-anchor="middle" fill="#9E3316" font-size="13" font-weight="700">故障后果：环回丢包 / Wi-Fi 断流</text>
+  <text x="710" y="180" text-anchor="middle" fill="#7A3621" font-size="11.5">一连家里 Wi-Fi 网页转圈，切回 5G 秒恢复正常</text>
+
+  <!-- Bottom Row: Correct Fusion Flow -->
+  <rect x="28" y="242" width="864" height="138" rx="14" fill="#F1F9F5" stroke="#98CFB3" stroke-width="1.5"/>
+  <text x="48" y="270" fill="#175B3A" font-size="14.5" font-weight="700">✓ 正确融合架构：按家庭 Wi-Fi SSID 自动避让 ＋ 路由器单公网出口汇聚</text>
+
+  <rect x="48" y="290" width="238" height="70" rx="10" fill="#FFFFFF" stroke="#A3D9BE"/>
+  <text x="167" y="317" text-anchor="middle" fill="#183A46" font-size="13" font-weight="700">居家 Wi-Fi (SSID = Home_5G)</text>
+  <text x="167" y="339" text-anchor="middle" fill="#175B3A" font-size="11.5">手机自动断开本地代理，由软路由统一分流</text>
+
+  <rect x="316" y="290" width="256" height="70" rx="10" fill="#176C83"/>
+  <text x="444" y="317" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">全屋设备共享单一家庭公网 IP</text>
+  <text x="444" y="339" text-anchor="middle" fill="#CFE7EE" font-size="11.5">TV / PS5 / PC / 手机不触碰异地并发 IP 限额</text>
+
+  <rect x="602" y="290" width="268" height="70" rx="10" fill="#FFFFFF" stroke="#A3D9BE"/>
+  <text x="736" y="317" text-anchor="middle" fill="#183A46" font-size="13" font-weight="700">出门切至 5G / 公司网络</text>
+  <text x="736" y="339" text-anchor="middle" fill="#176C83" font-size="11.5">Shadowrocket On-Demand 自动唤醒接管</text>
+</svg>

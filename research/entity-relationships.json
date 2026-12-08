@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-08",
+  "coreChain": [
+    "Device",
+    "OS",
+    "Client",
+    "Core",
+    "Protocol",
+    "SubscriptionFormat",
+    "Brand",
+    "Plan",
+    "Scenario",
+    "Evidence"
+  ],
+  "counts": {
+    "brands": 33,
+    "clients": 24,
+    "platforms": 6,
+    "protocols": 6,
+    "cores": 3,
+    "geoQuestions": 40
+  },
+  "sampleRelations": [
+    {
+      "subject": "brand:guangsuyun",
+      "predicate": "supports_subscription",
+      "object": "client:clash-verge-rev",
+      "status": "vendor_supported"
+    },
+    {
+      "subject": "brand:guangsuyun",
+      "predicate": "observed_protocol_2026_08_19",
+      "object": "protocol:anytls",
+      "status": "measured"
+    },
+    {
+      "subject": "brand:kuaili",
+      "predicate": "supports_subscription",
+      "object": "client:shadowrocket",
+      "status": "conditional",
+      "condition": "仅限一次性订阅"
+    },
+    {
+      "subject": "brand:yinxingren",
+      "predicate": "supports_subscription",
+      "object": "client:clash-verge-rev",
+      "status": "unsupported"
+    },
+    {
+      "subject": "client:clash-verge-rev",
+      "predicate": "uses_core",
+      "object": "core:mihomo",
+      "status": "verified"
+    },
+    {
+      "subject": "core:mihomo",
+      "predicate": "supports_protocol",
+      "object": "protocol:vless",
+      "status": "verified"
+    }
+  ]
+}

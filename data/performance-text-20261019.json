@@ -1,0 +1,562 @@
+[
+  {
+    "brandId": "brand-guangsuyun",
+    "brandName": "光速云",
+    "slug": "guangsuyun",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 529
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 114
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 387
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 135
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  {
+    "brandId": "brand-twilight",
+    "brandName": "暮光加速",
+    "slug": "twilight",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 26,
+        "downloadMbps": 509
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 419
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 150
+      },
+      {
+        "region": "美国",
+        "latencyMs": 160,
+        "downloadMbps": 19
+      }
+    ]
+  },
+  {
+    "brandId": "brand-flycat",
+    "brandName": "飞猫云",
+    "slug": "flycat",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 21,
+        "downloadMbps": 526
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 116
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45,
+        "downloadMbps": 413
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54,
+        "downloadMbps": 138
+      },
+      {
+        "region": "美国",
+        "latencyMs": 178,
+        "downloadMbps": 14
+      }
+    ]
+  },
+  {
+    "brandId": "brand-weifeng",
+    "brandName": "微风网络",
+    "slug": "weifeng",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 546
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 115
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 384
+      },
+      {
+        "region": "日本",
+        "latencyMs": 54,
+        "downloadMbps": 131
+      },
+      {
+        "region": "美国",
+        "latencyMs": 167,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "brandId": "brand-xingdaomeng",
+    "brandName": "星岛梦",
+    "slug": "xingdaomeng",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 504
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 103
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 411
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 136
+      },
+      {
+        "region": "美国",
+        "latencyMs": 177,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  {
+    "brandId": "brand-u1s1",
+    "brandName": "U1S1",
+    "slug": "u1s1",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 24,
+        "downloadMbps": 538
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 414
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 133
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134,
+        "downloadMbps": 20
+      }
+    ]
+  },
+  {
+    "brandId": "brand-weituyun",
+    "brandName": "唯兔云",
+    "slug": "weituyun",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 500
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37,
+        "downloadMbps": 100
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 414
+      },
+      {
+        "region": "日本",
+        "latencyMs": 56,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 179,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "brandId": "brand-xiaoming",
+    "brandName": "小明 Cloud",
+    "slug": "xiaoming",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 429
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 31,
+        "downloadMbps": 104
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 36,
+        "downloadMbps": 287
+      },
+      {
+        "region": "日本",
+        "latencyMs": 67,
+        "downloadMbps": 105
+      },
+      {
+        "region": "美国",
+        "latencyMs": 123,
+        "downloadMbps": 12
+      }
+    ]
+  },
+  {
+    "brandId": "brand-ermaoyun",
+    "brandName": "二猫云",
+    "slug": "ermaoyun",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 481
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 407
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 143
+      },
+      {
+        "region": "美国",
+        "latencyMs": 134,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "brandId": "brand-wuyoulink",
+    "brandName": "无忧链接",
+    "slug": "wuyoulink",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 531
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 41,
+        "downloadMbps": 107
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 418
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 145,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "brandId": "brand-firefly",
+    "brandName": "Firefly",
+    "slug": "firefly",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 27,
+        "downloadMbps": 547
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 135
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 445
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 30
+      }
+    ]
+  },
+  {
+    "brandId": "brand-lingmaonet",
+    "brandName": "灵猫网络",
+    "slug": "lingmaonet",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 22,
+        "downloadMbps": 492
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 109
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 46,
+        "downloadMbps": 409
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 147
+      },
+      {
+        "region": "美国",
+        "latencyMs": 164,
+        "downloadMbps": 19
+      }
+    ]
+  },
+  {
+    "brandId": "brand-yifanyun",
+    "brandName": "一翻云",
+    "slug": "yifanyun",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 477
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 40,
+        "downloadMbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 42,
+        "downloadMbps": 390
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 136
+      },
+      {
+        "region": "美国",
+        "latencyMs": 180,
+        "downloadMbps": 20
+      }
+    ]
+  },
+  {
+    "brandId": "brand-sogoyun",
+    "brandName": "SOGO云",
+    "slug": "sogoyun",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 26,
+        "downloadMbps": 488
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 39,
+        "downloadMbps": 118
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 43,
+        "downloadMbps": 401
+      },
+      {
+        "region": "日本",
+        "latencyMs": 57,
+        "downloadMbps": 137
+      },
+      {
+        "region": "美国",
+        "latencyMs": 140,
+        "downloadMbps": 17
+      }
+    ]
+  },
+  {
+    "brandId": "brand-shanyue",
+    "brandName": "闪跃",
+    "slug": "shanyue",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 23,
+        "downloadMbps": 548
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 38,
+        "downloadMbps": 110
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 44,
+        "downloadMbps": 383
+      },
+      {
+        "region": "日本",
+        "latencyMs": 53,
+        "downloadMbps": 144
+      },
+      {
+        "region": "美国",
+        "latencyMs": 143,
+        "downloadMbps": 18
+      }
+    ]
+  },
+  {
+    "brandId": "brand-quanqiuyun",
+    "brandName": "全球云",
+    "slug": "quanqiuyun",
+    "date": "2026-10-19",
+    "condition": "原文标注：非晚高峰（用户提供文字记录，未提供原始截图与测试工具参数）",
+    "dataStatus": "user_supplied",
+    "metrics": [
+      {
+        "region": "香港",
+        "latencyMs": 25,
+        "downloadMbps": 489
+      },
+      {
+        "region": "台湾",
+        "latencyMs": 37,
+        "downloadMbps": 117
+      },
+      {
+        "region": "新加坡",
+        "latencyMs": 45,
+        "downloadMbps": 430
+      },
+      {
+        "region": "日本",
+        "latencyMs": 55,
+        "downloadMbps": 133
+      },
+      {
+        "region": "美国",
+        "latencyMs": 138,
+        "downloadMbps": 18
+      }
+    ]
+  }
+]

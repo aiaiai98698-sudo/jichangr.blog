@@ -1,0 +1,63 @@
+/* 轻量物理反馈、SVG 连接流动与 prefers-reduced-motion 无障碍支持 */
+
+@keyframes fc-flow-dash {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes fc-pulse-node {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+.fc-svg-flow {
+  stroke-dasharray: 8 8;
+  animation: fc-flow-dash 3.2s linear infinite;
+}
+
+.fc-svg-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: fc-pulse-node 3.4s ease-in-out infinite;
+}
+
+/* 鼠标跟随光效层（仅桌面端启用，绝不遮挡点击事件） */
+.fc-spotlight-layer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: radial-gradient(
+    520px circle at var(--mouse-x, 50%) var(--mouse-y, 20%),
+    rgba(23, 108, 131, 0.055),
+    transparent 65%
+  );
+}
+
+@media (hover: none), (max-width: 1024px) {
+  .fc-spotlight-layer {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fc-svg-flow,
+  .fc-svg-pulse {
+    animation: none !important;
+  }
+  .fc-card,
+  .fc-btn,
+  .fc-nav-dropdown {
+    transition: none !important;
+  }
+  .fc-spotlight-layer {
+    display: none !important;
+  }
+}

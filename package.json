@@ -1,0 +1,36 @@
+{
+  "name": "jichangr-blog",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "机场融 JichangR (https://jichangr.blog) — 全场景网络服务评测、跨平台客户端兼容性与网络技术知识平台",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build:og": "node scripts/generate-og-cards.mjs",
+    "build": "node scripts/generate-og-cards.mjs && vitepress build docs && node scripts/build-seo-assets.mjs && node scripts/run-pagefind.mjs",
+    "preview": "vitepress preview docs --host 127.0.0.1 --port 4173",
+    "typecheck": "vue-tsc --noEmit",
+    "audit:data": "node scripts/audit-data.mjs",
+    "audit:freshness": "node scripts/audit-freshness.mjs",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:seo": "node scripts/audit-seo.mjs",
+    "audit:links": "node scripts/audit-links.mjs",
+    "audit:browser": "node scripts/audit-browser.mjs",
+    "audit:prelaunch": "node scripts/audit-prelaunch-seo.mjs",
+    "indexnow:dryrun": "node scripts/submit-indexnow.mjs",
+    "verify": "npm run typecheck && npm run audit:data && npm run build && npm run audit:freshness && npm run audit:content && npm run audit:seo && npm run audit:links && npm run audit:browser && npm run audit:prelaunch"
+  },
+  "dependencies": {
+    "vitepress": "1.6.4",
+    "vue": "3.5.47"
+  },
+  "devDependencies": {
+    "pagefind": "1.6.0",
+    "playwright": "1.57.0",
+    "typescript": "5.9.3",
+    "vue-tsc": "3.4.1"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

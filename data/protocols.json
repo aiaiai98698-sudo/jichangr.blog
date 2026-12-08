@@ -1,0 +1,56 @@
+[
+  {
+    "protocolId": "vless",
+    "name": "VLESS",
+    "slug": "vless",
+    "encryptionModel": "无内置冗余加密，依赖外层 TLS / Reality 安全传输",
+    "typicalCores": ["xray", "sing-box", "mihomo"],
+    "strengths": "协议开销低、原生支持 XTLS-Vision 与 Reality 抗特征识别，是当前资料中最常见的新一代专线/中转协议之一。",
+    "compatibilityCaveat": "不支持已停止维护的原版 Clash（非 Meta/Mihomo 内核），必须使用 Mihomo、Xray 或 sing-box 内核客户端。"
+  },
+  {
+    "protocolId": "shadowsocks",
+    "name": "Shadowsocks (SS)",
+    "slug": "shadowsocks",
+    "encryptionModel": "AEAD (AES-GCM / ChaCha20-Poly1305) 或 2022-blake3",
+    "typicalCores": ["mihomo", "xray", "sing-box", "shadowsocks-rust"],
+    "strengths": "几乎所有桌面、移动端与软路由客户端通用支持，硬件算力消耗低。",
+    "compatibilityCaveat": "直连公网环境下抗特征识别弱，通常需搭配 IEPL/IPLC 专线或中转入口使用；在 2026-08-11 实测资料中为多品牌测试订阅可见协议。"
+  },
+  {
+    "protocolId": "trojan",
+    "name": "Trojan",
+    "slug": "trojan",
+    "encryptionModel": "标准 TLS 握手伪装 HTTPS 流量",
+    "typicalCores": ["mihomo", "xray", "sing-box"],
+    "strengths": "TLS 兼容性高，客户端覆盖广泛（含 Clash 系、Shadowrocket、Stash、Quantumult X）。",
+    "compatibilityCaveat": "需要完整 TLS 证书校验环境；部分品牌（如唯兔云、全球云）在资料中标注采用 Trojan。"
+  },
+  {
+    "protocolId": "hysteria2",
+    "name": "Hysteria 2",
+    "slug": "hysteria2",
+    "encryptionModel": "基于 QUIC (UDP) 的自定义拥塞控制",
+    "typicalCores": ["mihomo", "sing-box", "hysteria"],
+    "strengths": "在高丢包、高延迟跨国链路上可提升单线程吞吐表现。",
+    "compatibilityCaveat": "依赖 UDP 通畅，若本地运营商或企业防火墙对 UDP 限速 (QoS) 严重，实际表现可能回落；要求较新版本的 Mihomo / sing-box / Shadowrocket。"
+  },
+  {
+    "protocolId": "anytls",
+    "name": "AnyTLS",
+    "slug": "anytls",
+    "encryptionModel": "基于 TLS 的轻量帧多路复用协议",
+    "typicalCores": ["sing-box", "mihomo (新版)"],
+    "strengths": "在光速云 2026-08-19 珠海联通测试图的电信测试节点中实际可见该协议类型。",
+    "compatibilityCaveat": "旧版客户端内核（如长期未更新的 Clash 内核或旧版软件）可能无法识别 AnyTLS 节点，必须核对客户端与内核版本。"
+  },
+  {
+    "protocolId": "vmess",
+    "name": "VMess",
+    "slug": "vmess",
+    "encryptionModel": "带时间戳鉴权的加密传输协议",
+    "typicalCores": ["xray", "v2ray", "mihomo", "sing-box"],
+    "strengths": "历史存量客户端广泛兼容，常与 WebSocket + TLS 配合。",
+    "compatibilityCaveat": "依赖客户端与服务端系统时间误差在允许范围内（通常 90 秒内）。"
+  }
+]

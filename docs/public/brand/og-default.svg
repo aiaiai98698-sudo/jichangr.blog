@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" fill="none">
+  <rect width="1200" height="630" fill="#FAFCFD"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#D6E4E9" stroke-width="2"/>
+  <rect x="780" y="96" width="324" height="438" rx="22" fill="#152831"/>
+  <path d="M820 260 C 890 190, 990 190, 1060 280" stroke="#176C83" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M820 380 C 900 420, 980 350, 1060 280" stroke="#EB8D6E" stroke-width="3"/>
+  <circle cx="820" cy="260" r="10" fill="#176C83"/>
+  <circle cx="820" cy="380" r="10" fill="#6EC2D8"/>
+  <circle cx="1060" cy="280" r="12" fill="#EB8D6E"/>
+  <rect x="108" y="108" width="68" height="68" rx="18" fill="#176C83"/>
+  <path d="M126 160V124h16c8.2 0 13.6 4.6 13.6 11.4 0 5.4-3.4 9.5-8.8 10.8L158 160h-9.6l-9.4-8.6H134V160h-8Zm8-15.8h7c3.8 0 6.1-1.7 6.1-4.6 0-3-2.3-4.6-6.1-4.6h-7v9.2Z" fill="#FFFFFF"/>
+  <circle cx="158" cy="126" r="5" fill="#EB8D6E"/>
+  <text x="108" y="254" fill="#183A46" font-family="system-ui, 'PingFang SC', sans-serif" font-size="56" font-weight="800">机场融 JichangR</text>
+  <text x="108" y="316" fill="#176C83" font-family="system-ui, 'PingFang SC', sans-serif" font-size="28" font-weight="600">融合每一种连接，探索更好的网络体验</text>
+  <text x="108" y="382" fill="#59747C" font-family="system-ui, 'PingFang SC', sans-serif" font-size="22">33家品牌档案 · 24款全平台客户端 · 融合兼容性矩阵 · 消费决策工具</text>
+  <text x="108" y="512" fill="#59747C" font-family="monospace" font-size="20">https://jichangr.blog</text>
+</svg>

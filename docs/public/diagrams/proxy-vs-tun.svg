@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 420" width="920" height="420" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
+  <rect width="920" height="420" rx="18" fill="#FAFCFD" stroke="#D6E4E9" stroke-width="1.5"/>
+  <rect x="24" y="20" width="872" height="46" rx="10" fill="#152831"/>
+  <text x="44" y="49" fill="#FFFFFF" font-size="16" font-weight="700">系统代理（System Proxy）vs TUN 虚拟网卡模式 · 进程接管粒度原理</text>
+  <text x="876" y="48" text-anchor="end" fill="#9BC3CF" font-size="12">机场融 JichangR 技术示意图</text>
+
+  <!-- Left panel: System Proxy -->
+  <rect x="28" y="84" width="416" height="310" rx="14" fill="#FFFFFF" stroke="#D6E4E9" stroke-width="1.5"/>
+  <rect x="28" y="84" width="416" height="42" rx="14" fill="#EAF4F6"/>
+  <text x="48" y="110" fill="#176C83" font-size="15" font-weight="700">A. 系统代理模式（HTTP / SOCKS5 端口）</text>
+
+  <rect x="52" y="144" width="160" height="58" rx="10" fill="#EBF7F1" stroke="#A3D9BE"/>
+  <text x="132" y="169" text-anchor="middle" fill="#175B3A" font-size="13.5" font-weight="700">浏览器（Chrome/Edge）</text>
+  <text x="132" y="190" text-anchor="middle" fill="#2E6F4E" font-size="11.5">主动读取系统代理设置</text>
+
+  <rect x="240" y="144" width="180" height="58" rx="10" fill="#FFF3EF" stroke="#EB8D6E"/>
+  <text x="330" y="169" text-anchor="middle" fill="#A04022" font-size="13.5" font-weight="700">CLI / Docker / IDE 终端</text>
+  <text x="330" y="190" text-anchor="middle" fill="#9E4E34" font-size="11.5">默认无视系统注册表代理！</text>
+
+  <path d="M132 202 L132 252" stroke="#176C83" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+  <path d="M330 202 L330 330" stroke="#EB8D6E" stroke-width="2" stroke-dasharray="5,4"/>
+
+  <rect x="52" y="256" width="160" height="52" rx="10" fill="#176C83"/>
+  <text x="132" y="280" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="700">127.0.0.1:7897</text>
+  <text x="132" y="298" text-anchor="middle" fill="#CFE7EE" font-size="11">Mihomo / sing-box 分流</text>
+
+  <rect x="52" y="330" width="160" height="44" rx="9" fill="#183A46"/>
+  <text x="132" y="357" text-anchor="middle" fill="#FFFFFF" font-size="12.5" font-weight="700">经机场加密节点转发</text>
+
+  <rect x="240" y="330" width="180" height="44" rx="9" fill="#FDECE8" stroke="#E8B4A6"/>
+  <text x="330" y="357" text-anchor="middle" fill="#A04022" font-size="12" font-weight="700">直接走本地宽带（易超时）</text>
+
+  <!-- Right panel: TUN Mode -->
+  <rect x="476" y="84" width="416" height="310" rx="14" fill="#FFFFFF" stroke="#176C83" stroke-width="1.5"/>
+  <rect x="476" y="84" width="416" height="42" rx="14" fill="#176C83"/>
+  <text x="496" y="110" fill="#FFFFFF" font-size="15" font-weight="700">B. TUN 虚拟网卡模式（L3 全系统路由接管）</text>
+
+  <rect x="500" y="144" width="112" height="52" rx="9" fill="#EAF4F6" stroke="#B7D7E2"/>
+  <text x="556" y="168" text-anchor="middle" fill="#183A46" font-size="12.5" font-weight="700">浏览器</text>
+  <text x="556" y="186" text-anchor="middle" fill="#59747C" font-size="11">TCP / QUIC</text>
+
+  <rect x="626" y="144" width="118" height="52" rx="9" fill="#EAF4F6" stroke="#B7D7E2"/>
+  <text x="685" y="168" text-anchor="middle" fill="#183A46" font-size="12.5" font-weight="700">终端 / Git</text>
+  <text x="685" y="186" text-anchor="middle" fill="#59747C" font-size="11">Claude / Codex CLI</text>
+
+  <rect x="758" y="144" width="112" height="52" rx="9" fill="#EAF4F6" stroke="#B7D7E2"/>
+  <text x="814" y="168" text-anchor="middle" fill="#183A46" font-size="12.5" font-weight="700">Docker / 游戏</text>
+  <text x="814" y="186" text-anchor="middle" fill="#59747C" font-size="11">UDP / 底层请求</text>
+
+  <path d="M556 196 L650 236 M685 196 L685 236 M814 196 L720 236" stroke="#176C83" stroke-width="2.2"/>
+
+  <rect x="500" y="238" width="370" height="58" rx="10" fill="#152831"/>
+  <text x="685" y="264" text-anchor="middle" fill="#FFFFFF" font-size="13.5" font-weight="700">Wintun (Windows) / utun (macOS/Linux) 虚拟网卡</text>
+  <text x="685" y="284" text-anchor="middle" fill="#9BC3CF" font-size="11.5">需要 Service / Helper 提权；自动按 Rule 分流与 DNS 劫持</text>
+
+  <path d="M600 296 L568 330 M760 296 L792 330" stroke="#176C83" stroke-width="2"/>
+
+  <rect x="500" y="332" width="174" height="44" rx="9" fill="#EBF7F1" stroke="#A3D9BE"/>
+  <text x="587" y="359" text-anchor="middle" fill="#175B3A" font-size="12" font-weight="700">国内/企业内网 → 直连满速</text>
+
+  <rect x="696" y="332" width="174" height="44" rx="9" fill="#176C83"/>
+  <text x="783" y="359" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">海外规则域名 → 代理通道</text>
+
+  <defs>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#176C83"/>
+    </marker>
+  </defs>
+</svg>

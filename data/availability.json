@@ -1,0 +1,36 @@
+[
+  {
+    "brandSlug": "guangsuyun",
+    "brandName": "光速云",
+    "testedAt": "2026-08-19",
+    "sourceEvidenceId": "ev-gsy-0819-cu-zh-unlock",
+    "dataStatus": "measured",
+    "conditions": "珠海联通 9Gbps 单线程 | test-基础流媒体 (70节点：VLESS + AnyTLS)",
+    "platforms": {
+      "OpenAI / ChatGPT": { "status": "partial", "detail": "JP/SG/US/TW多数解锁；SS三网图显示HK仅APP；部分电信AnyTLS节点N/A或失败" },
+      "Gemini": { "status": "partial", "detail": "在8/19 SS三网图(12-13-01/50/58)中主要SG/MY/TR解锁，HK/JP/US多数失败" },
+      "Claude": { "status": "user_supplied", "detail": "8/19基础流媒体图未测试Claude，品牌资料记载支持" },
+      "Netflix": { "status": "verified", "detail": "JP/SG/US/TW(识别GB)/HK绝大多数节点解锁；极少数N/A" },
+      "Disney+": { "status": "partial", "detail": "JP/SG/US/HK多数解锁；TW落地识别GB；香港18/电信部分节点N/A" },
+      "YouTube": { "status": "partial", "detail": "JP/US/HK多数解锁；SG与TW多数节点在该次测试中显示送中(CN)" },
+      "TikTok": { "status": "partial", "detail": "US全解锁，JP/SG/TW/HK存在部分节点解锁与部分失败混杂" }
+    }
+  },
+  {
+    "brandSlug": "wuyoulink",
+    "brandName": "无忧链接",
+    "testedAt": "2026-07-18",
+    "sourceEvidenceId": "ev-wuyou-0718-unlock",
+    "dataStatus": "measured",
+    "conditions": "珠海联通 9Gbps 32线程 | ynd - 御三家流媒体 (50节点 VLESS)",
+    "platforms": {
+      "OpenAI / ChatGPT": { "status": "not_tested", "detail": "2026-07-18 截图仅测御三家流媒体，未含 AI 探测；品牌资料宣称支持" },
+      "Gemini": { "status": "not_tested", "detail": "未实测" },
+      "Claude": { "status": "not_tested", "detail": "未实测" },
+      "Netflix": { "status": "verified", "detail": "50/50 节点显示解锁对应地区" },
+      "Disney+": { "status": "verified", "detail": "50/50 节点显示解锁对应地区" },
+      "YouTube": { "status": "partial", "detail": "49/50 节点解锁，香港HKG-01 显示送中(CN)" },
+      "TikTok": { "status": "not_tested", "detail": "未实测（品牌资料宣称跨区直连）" }
+    }
+  }
+]

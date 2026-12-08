@@ -1,0 +1,198 @@
+keyword,search_intent,decision_stage,target_url,content_type
+机场推荐,commercial,Consideration,/recommend/,Pillar
+2026机场推荐,commercial,Consideration,/recommend/,Pillar
+机场排行,commercial,Decision,/recommend/ranking/,Ranking
+机场排名,commercial,Decision,/recommend/ranking/,Ranking
+机场排行榜,commercial,Decision,/recommend/ranking/,Ranking
+稳定机场,commercial,Consideration,/recommend/stable/,Cluster
+靠谱机场,commercial,Consideration,/recommend/stable/,Cluster
+性价比机场,commercial,Decision,/recommend/value/,Cluster
+好用的机场,commercial,Awareness,/recommend/,Pillar
+梯子推荐,commercial,Awareness,/recommend/,Pillar
+科学上网,informational,Awareness,/support/beginner-guide/,Guide
+机场评测,commercial,Evaluation,/research/,Hub
+机场测评,commercial,Evaluation,/research/,Hub
+机场对比,commercial,Decision,/compare/,Tool/Hub
+机场大全,informational,Awareness,/brands/,Database
+机场导航,navigational,Awareness,/brands/,Database
+老牌机场,commercial,Evaluation,/recommend/veteran/,Cluster
+高速机场,commercial,Evaluation,/recommend/high-speed/,Cluster
+专线机场,commercial,Evaluation,/recommend/dedicated-line/,Cluster
+便宜机场,transactional,Decision,/pricing/budget/,Cluster
+低价机场,transactional,Decision,/pricing/budget/,Cluster
+大流量机场,commercial,Decision,/recommend/large-traffic/,Cluster
+月付机场,transactional,Decision,/pricing/monthly/,Cluster
+季付机场,transactional,Decision,/pricing/quarterly/,Cluster
+年付机场,transactional,Decision,/pricing/yearly/,Cluster
+不限时机场,transactional,Decision,/pricing/one-time/,Cluster
+永久流量套餐,transactional,Decision,/pricing/one-time/,Cluster
+新手机场,commercial,Awareness,/recommend/beginner/,Cluster
+备用机场,commercial,Decision,/recommend/backup/,Cluster
+免费机场研究,informational,Awareness,/recommend/free-research/,Research
+机场价格,informational,Evaluation,/pricing/,Hub
+机场价格排行榜,transactional,Decision,/pricing/ranking/,Ranking
+机场优惠码,transactional,Decision,/pricing/coupons/,Cluster
+VPN与机场区别,informational,Awareness,/recommend/vpn-vs-airport/,Guide
+多设备机场,commercial,Evaluation,/fusion/multi-device/,Pillar
+跨平台机场,commercial,Evaluation,/fusion/multi-device/,Pillar
+不限设备机场,informational,Evaluation,/compatibility/device-limits/,Guide
+客户端兼容性,informational,Evaluation,/compatibility/,Matrix/Hub
+Clash兼容机场,commercial,Decision,/recommend/clash/,Cluster
+专属客户端机场,commercial,Evaluation,/recommend/proprietary-client/,Cluster
+电脑手机共用机场,commercial,Consideration,/fusion/windows-iphone/,Scenario
+Windows与Android组合网络,informational,Consideration,/fusion/windows-android/,Scenario
+macOS与iPhone苹果生态机场,informational,Consideration,/fusion/macos-iphone/,Scenario
+家庭网络与软路由机场,informational,Evaluation,/fusion/home-network/,Scenario
+AI机场,commercial,Evaluation,/fusion/ai-office/,Pillar
+AI办公网络,informational,Evaluation,/fusion/ai-office/,Pillar
+ChatGPT机场,commercial,Evaluation,/fusion/chatgpt/,Scenario
+Claude网络要求,informational,Evaluation,/fusion/claude/,Scenario
+Gemini网络要求,informational,Evaluation,/fusion/gemini/,Scenario
+Codex办公网络,informational,Evaluation,/fusion/codex/,Scenario
+Netflix机场,commercial,Evaluation,/fusion/netflix/,Scenario
+YouTube网络,informational,Evaluation,/fusion/youtube/,Scenario
+Disney+解锁,informational,Evaluation,/fusion/disney-plus/,Scenario
+TikTok网络,informational,Evaluation,/fusion/tiktok/,Scenario
+轻度使用机场,commercial,Decision,/fusion/light-usage/,Scenario
+大流量使用场景,commercial,Decision,/fusion/heavy-traffic/,Scenario
+光速云评测,commercial,Evaluation,/research/guangsuyun/,Brand Review
+光速云套餐价格,transactional,Decision,/pricing/guangsuyun/,Brand Pricing
+光速云客户端兼容,informational,Evaluation,/compatibility/guangsuyun/,Compatibility
+光速云优惠码,transactional,Decision,/offers/guangsuyun/,Offer/Coupon
+暮光加速评测,commercial,Evaluation,/research/twilight/,Brand Review
+暮光加速套餐价格,transactional,Decision,/research/twilight/,Brand Pricing
+暮光加速客户端兼容,informational,Evaluation,/research/twilight/,Compatibility
+暮光加速优惠码,transactional,Decision,/offers/twilight/,Offer/Coupon
+飞猫云评测,commercial,Evaluation,/research/flycat/,Brand Review
+飞猫云套餐价格,transactional,Decision,/research/flycat/,Brand Pricing
+飞猫云客户端兼容,informational,Evaluation,/research/flycat/,Compatibility
+飞猫云优惠码,transactional,Decision,/offers/flycat/,Offer/Coupon
+微风网络评测,commercial,Evaluation,/research/weifeng/,Brand Review
+微风网络套餐价格,transactional,Decision,/research/weifeng/,Brand Pricing
+微风网络客户端兼容,informational,Evaluation,/research/weifeng/,Compatibility
+微风网络优惠码,transactional,Decision,/offers/weifeng/,Offer/Coupon
+大佬云评测,commercial,Evaluation,/research/dalaoyun/,Brand Review
+大佬云套餐价格,transactional,Decision,/research/dalaoyun/,Brand Pricing
+大佬云客户端兼容,informational,Evaluation,/research/dalaoyun/,Compatibility
+大佬云优惠码,transactional,Decision,/offers/dalaoyun/,Offer/Coupon
+星岛梦评测,commercial,Evaluation,/research/xingdaomeng/,Brand Review
+星岛梦套餐价格,transactional,Decision,/research/xingdaomeng/,Brand Pricing
+星岛梦客户端兼容,informational,Evaluation,/research/xingdaomeng/,Compatibility
+星岛梦优惠码,transactional,Decision,/offers/xingdaomeng/,Offer/Coupon
+速界评测,commercial,Evaluation,/research/sujie/,Brand Review
+速界套餐价格,transactional,Decision,/research/sujie/,Brand Pricing
+速界客户端兼容,informational,Evaluation,/research/sujie/,Compatibility
+速界优惠码,transactional,Decision,/offers/sujie/,Offer/Coupon
+隐形人评测,commercial,Evaluation,/research/yinxingren/,Brand Review
+隐形人套餐价格,transactional,Decision,/research/yinxingren/,Brand Pricing
+隐形人客户端兼容,informational,Evaluation,/research/yinxingren/,Compatibility
+隐形人优惠码,transactional,Decision,/offers/yinxingren/,Offer/Coupon
+U1S1评测,commercial,Evaluation,/research/u1s1/,Brand Review
+U1S1套餐价格,transactional,Decision,/research/u1s1/,Brand Pricing
+U1S1客户端兼容,informational,Evaluation,/research/u1s1/,Compatibility
+U1S1优惠码,transactional,Decision,/offers/u1s1/,Offer/Coupon
+唯兔云评测,commercial,Evaluation,/research/weituyun/,Brand Review
+唯兔云套餐价格,transactional,Decision,/research/weituyun/,Brand Pricing
+唯兔云客户端兼容,informational,Evaluation,/research/weituyun/,Compatibility
+唯兔云优惠码,transactional,Decision,/offers/weituyun/,Offer/Coupon
+光年梯评测,commercial,Evaluation,/research/guangnianti/,Brand Review
+光年梯套餐价格,transactional,Decision,/research/guangnianti/,Brand Pricing
+光年梯客户端兼容,informational,Evaluation,/research/guangnianti/,Compatibility
+光年梯优惠码,transactional,Decision,/offers/guangnianti/,Offer/Coupon
+快狸评测,commercial,Evaluation,/research/kuaili/,Brand Review
+快狸套餐价格,transactional,Decision,/research/kuaili/,Brand Pricing
+快狸客户端兼容,informational,Evaluation,/research/kuaili/,Compatibility
+快狸优惠码,transactional,Decision,/offers/kuaili/,Offer/Coupon
+二猫云评测,commercial,Evaluation,/research/ermaoyun/,Brand Review
+二猫云套餐价格,transactional,Decision,/research/ermaoyun/,Brand Pricing
+二猫云客户端兼容,informational,Evaluation,/research/ermaoyun/,Compatibility
+二猫云优惠码,transactional,Decision,/offers/ermaoyun/,Offer/Coupon
+小明 Cloud评测,commercial,Evaluation,/research/xiaoming/,Brand Review
+小明 Cloud套餐价格,transactional,Decision,/research/xiaoming/,Brand Pricing
+小明 Cloud客户端兼容,informational,Evaluation,/research/xiaoming/,Compatibility
+小明 Cloud优惠码,transactional,Decision,/offers/xiaoming/,Offer/Coupon
+无忧链接评测,commercial,Evaluation,/research/wuyoulink/,Brand Review
+无忧链接套餐价格,transactional,Decision,/research/wuyoulink/,Brand Pricing
+Firefly评测,commercial,Evaluation,/research/firefly/,Brand Review
+Firefly套餐价格,transactional,Decision,/research/firefly/,Brand Pricing
+宇宙云评测,commercial,Evaluation,/research/yuzhouyun/,Brand Review
+宇宙云套餐价格,transactional,Decision,/research/yuzhouyun/,Brand Pricing
+灵猫网络评测,commercial,Evaluation,/research/lingmaonet/,Brand Review
+灵猫网络套餐价格,transactional,Decision,/research/lingmaonet/,Brand Pricing
+极连云评测,commercial,Evaluation,/research/jilianyun/,Brand Review
+极连云套餐价格,transactional,Decision,/research/jilianyun/,Brand Pricing
+一翻云评测,commercial,Evaluation,/research/yifanyun/,Brand Review
+一翻云套餐价格,transactional,Decision,/research/yifanyun/,Brand Pricing
+SOGO云评测,commercial,Evaluation,/research/sogoyun/,Brand Review
+SOGO云套餐价格,transactional,Decision,/research/sogoyun/,Brand Pricing
+可信云评测,commercial,Evaluation,/research/kexinyun/,Brand Review
+可信云套餐价格,transactional,Decision,/research/kexinyun/,Brand Pricing
+闪跃评测,commercial,Evaluation,/research/shanyue/,Brand Review
+闪跃套餐价格,transactional,Decision,/research/shanyue/,Brand Pricing
+全球云评测,commercial,Evaluation,/research/quanqiuyun/,Brand Review
+全球云套餐价格,transactional,Decision,/research/quanqiuyun/,Brand Pricing
+闪电鼠评测,commercial,Evaluation,/research/shandianshu/,Brand Review
+闪电鼠套餐价格,transactional,Decision,/research/shandianshu/,Brand Pricing
+云界线评测,commercial,Evaluation,/research/yunjiexian/,Brand Review
+云界线套餐价格,transactional,Decision,/research/yunjiexian/,Brand Pricing
+榴莲云评测,commercial,Evaluation,/research/liulianyun/,Brand Review
+榴莲云套餐价格,transactional,Decision,/research/liulianyun/,Brand Pricing
+神行加速评测,commercial,Evaluation,/research/shenxing/,Brand Review
+神行加速套餐价格,transactional,Decision,/research/shenxing/,Brand Pricing
+环球梯评测,commercial,Evaluation,/research/huanqiuti/,Brand Review
+环球梯套餐价格,transactional,Decision,/research/huanqiuti/,Brand Pricing
+梯子云评测,commercial,Evaluation,/research/tiziyun/,Brand Review
+梯子云套餐价格,transactional,Decision,/research/tiziyun/,Brand Pricing
+灵动云评测,commercial,Evaluation,/research/lingdongyun/,Brand Review
+灵动云套餐价格,transactional,Decision,/research/lingdongyun/,Brand Pricing
+浪网评测,commercial,Evaluation,/research/langwang/,Brand Review
+浪网套餐价格,transactional,Decision,/research/langwang/,Brand Pricing
+边缘节点评测,commercial,Evaluation,/research/edgenova/,Brand Review
+边缘节点套餐价格,transactional,Decision,/research/edgenova/,Brand Pricing
+Windows代理客户端,informational,Consideration,/clients/windows/,Platform Guide
+macOS代理客户端,informational,Consideration,/clients/macos/,Platform Guide
+Android安卓代理客户端,informational,Consideration,/clients/android/,Platform Guide
+iPhone iOS代理客户端,informational,Consideration,/clients/ios/,Platform Guide
+Linux代理客户端,informational,Consideration,/clients/linux/,Platform Guide
+OpenWrt软路由客户端,informational,Consideration,/clients/openwrt/,Platform Guide
+Clash Verge Rev下载与使用,informational,Implementation,/clients/clash-verge-rev/,Client Wiki
+v2rayN下载与使用,informational,Implementation,/clients/v2rayn/,Client Wiki
+FlClash下载与使用,informational,Implementation,/clients/flclash/,Client Wiki
+Clash Nyanpasu下载与使用,informational,Implementation,/clients/clash-nyanpasu/,Client Wiki
+Hiddify下载与使用,informational,Implementation,/clients/hiddify/,Client Wiki
+Karing下载与使用,informational,Implementation,/clients/karing/,Client Wiki
+Clash Mi下载与使用,informational,Implementation,/clients/clash-mi/,Client Wiki
+Mihomo Party下载与使用,informational,Implementation,/clients/mihomo-party/,Client Wiki
+v2rayNG下载与使用,informational,Implementation,/clients/v2rayng/,Client Wiki
+Clash Meta for Android下载与使用,informational,Implementation,/clients/clash-meta-android/,Client Wiki
+NekoBox for Android下载与使用,informational,Implementation,/clients/nekobox/,Client Wiki
+sing-box 官方客户端 (SFA/SFI/SFM)下载与使用,informational,Implementation,/clients/sing-box/,Client Wiki
+Shadowrocket (小火箭)下载与使用,informational,Implementation,/clients/shadowrocket/,Client Wiki
+Stash下载与使用,informational,Implementation,/clients/stash/,Client Wiki
+Quantumult X (圈 X)下载与使用,informational,Implementation,/clients/quantumult-x/,Client Wiki
+Surge 5 / Surge Mac下载与使用,informational,Implementation,/clients/surge/,Client Wiki
+Streisand下载与使用,informational,Implementation,/clients/streisand/,Client Wiki
+Potatso下载与使用,informational,Implementation,/clients/potatso/,Client Wiki
+OneClick下载与使用,informational,Implementation,/clients/oneclick/,Client Wiki
+v2rayA下载与使用,informational,Implementation,/clients/v2raya/,Client Wiki
+OpenClash下载与使用,informational,Implementation,/clients/openclash/,Client Wiki
+PassWall2下载与使用,informational,Implementation,/clients/passwall2/,Client Wiki
+Nikki下载与使用,informational,Implementation,/clients/nikki/,Client Wiki
+HomeProxy下载与使用,informational,Implementation,/clients/homeproxy/,Client Wiki
+IEPL与IPLC区别,informational,Awareness,/network/lines/iepl-vs-iplc/,Tech Article
+BGP中转与直连区别,informational,Awareness,/network/lines/bgp-transit-direct/,Tech Article
+VLESS协议介绍,informational,Evaluation,/network/protocols/vless/,Tech Article
+Trojan协议原理,informational,Awareness,/network/protocols/trojan/,Tech Article
+Shadowsocks协议解析,informational,Awareness,/network/protocols/shadowsocks/,Tech Article
+Hysteria 2协议原理,informational,Evaluation,/network/protocols/hysteria2/,Tech Article
+Mihomo与sing-box与Xray内核对比,informational,Evaluation,/network/cores/mihomo-singbox-xray/,Tech Article
+原生IP与独享IP与共享IP,informational,Evaluation,/network/ip/native-dedicated-shared/,Tech Article
+网络延迟抖动与丢包率,informational,Evaluation,/network/metrics/latency-jitter-loss/,Tech Article
+下载速度与带宽与流量倍率,informational,Evaluation,/network/metrics/speed-bandwidth-multiplier/,Tech Article
+DNS分流基础知识,informational,Implementation,/network/dns-basics/,Tech Article
+晚高峰网络拥塞原因,informational,Evaluation,/network/peak-congestion/,Tech Article
+机场订阅导入失败怎么办,informational,Implementation,/support/subscription-failed/,Troubleshooting
+订阅格式不兼容如何排查,informational,Implementation,/support/format-incompatible/,Troubleshooting
+机场节点超时连不上,informational,Implementation,/support/node-timeout/,Troubleshooting
+系统代理与TUN模式区别,informational,Implementation,/support/system-proxy-vs-tun/,Guide
+机场跑路预警与避坑,informational,Evaluation,/intel/,Intel

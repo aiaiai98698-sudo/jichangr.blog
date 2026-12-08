@@ -1,0 +1,13 @@
+[
+  {
+    "date": "2026-12-08",
+    "version": "1.0.0",
+    "type": "data_and_platform",
+    "title": "机场融 JichangR V13.0 全站数据底座与 Fusion Canvas 工程初版落地",
+    "details": [
+      "完成 33 家机场品牌、237 条套餐/规格记录、24 款客户端、6 大操作系统与 24 张原始实测/解锁截图审计建库。",
+      "严格隔离 4 家历史品牌与 16 条 2026-10-19 文字测速记录，如实披露光速云 SS/VLESS/AnyTLS 跨批次协议差异。",
+      "上线 Fusion Compatibility Center 融合兼容性矩阵与 10 项消费决策工具。"
+    ]
+  }
+]

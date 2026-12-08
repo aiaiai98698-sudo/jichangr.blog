@@ -1,0 +1,22 @@
+{
+  "auditDate": "2026-12-08",
+  "conflicts": [
+    { "id": "CF-001", "entity": "commercial_order", "severity": "high", "resolution": "Fixed 14-brand sequence per V13.0 §09." },
+    { "id": "CF-002", "entity": "framework", "severity": "high", "resolution": "VitePress 1.6.4 + Vue 3 + TypeScript per V13.0 §01." },
+    { "id": "CF-003", "entity": "brand_scope", "severity": "medium", "resolution": "All 33 brands indexed, not capped at 16." },
+    { "id": "CF-004", "entity": "measured_labels", "severity": "high", "resolution": "Downgraded unverified '亲测/独立实测' text claims to user_supplied or vendor_reported." },
+    { "id": "CF-005", "entity": "guangsuyun_plans", "severity": "medium", "resolution": "Database holds 7 plans; home fixed showcase displays 4 specified tiers." },
+    { "id": "CF-006", "entity": "guangsuyun_protocols", "severity": "high", "resolution": "Disclosed VLESS (doc & 8/19 CU), Shadowsocks (8/11 & 8/19 CT/CMCC/CU-HB), and AnyTLS (8/19 CU unlock telecom nodes)." },
+    { "id": "CF-007", "entity": "text_speedtest_2026_10_19", "severity": "medium", "resolution": "Classified as user_supplied historical text table, excluded from measured ranking." },
+    { "id": "CF-008", "entity": "weifeng_pricing", "severity": "medium", "resolution": "Detailed table ¥137/yr 100GB active; ¥7/50GB archived in price-history." },
+    { "id": "CF-009", "entity": "yinxingren_specs", "severity": "medium", "resolution": "Detailed table 144GB primary; 100GB & dual promo codes preserved for audit." },
+    { "id": "CF-010", "entity": "lingmaonet_pricing", "severity": "medium", "resolution": "Detailed table ¥25/150GB primary; ¥19 archived in price-history." },
+    { "id": "CF-011", "entity": "u1s1_onetime_plan", "severity": "low", "resolution": "1000GB one-time pack omitted from active plans until verified." },
+    { "id": "CF-012", "entity": "kuaili_url_and_annual", "severity": "medium", "resolution": "Fixed duplicate https:// prefix; annual 30GB reset cycle marked unknown." },
+    { "id": "CF-013", "entity": "wuyoulink_subscription", "severity": "medium", "resolution": "Marked conditional due to conflicting proprietary vs third-party records." },
+    { "id": "CF-014", "entity": "dual_affiliate_links", "severity": "low", "resolution": "Firefly and Yunjiexian use entry A publicly and retain entry B in registry." },
+    { "id": "CF-015", "entity": "langwang_entry_traffic", "severity": "low", "resolution": "Missing entry tier traffic marked null/unknown." },
+    { "id": "CF-016", "entity": "kexinyun_image_date", "severity": "low", "resolution": "Retained dateConfidence note and review-required tag." },
+    { "id": "CF-017", "entity": "unmanifested_july_images", "severity": "medium", "resolution": "Archived Weifeng and Wuyoulink July 2026 images in /evidence/2026-07/ with batch labels." }
+  ]
+}

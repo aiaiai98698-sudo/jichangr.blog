@@ -1,0 +1,56 @@
+[
+  {
+    "platformId": "windows",
+    "name": "Windows",
+    "slug": "windows",
+    "architectures": ["x64 (AMD64)", "arm64 (Windows on ARM)"],
+    "proxyModes": ["系统代理 (HTTP/SOCKS)", "TUN 虚拟网卡模式"],
+    "recommendedClients": ["clash-verge-rev", "v2rayn", "flclash", "clash-nyanpasu", "hiddify", "karing", "clash-mi"],
+    "keyConsiderations": "需区分系统代理（仅作用于读取系统代理的浏览器/应用）与 TUN 模式（接管终端、Docker、IDE 等全局流量）；部分品牌提供 Windows 自研客户端。"
+  },
+  {
+    "platformId": "macos",
+    "name": "macOS",
+    "slug": "macos",
+    "architectures": ["Apple Silicon (arm64 / M1-M4)", "Intel (x86_64)"],
+    "proxyModes": ["系统代理", "TUN / Network Extension"],
+    "recommendedClients": ["clash-verge-rev", "flclash", "clash-nyanpasu", "v2rayn", "hiddify", "karing", "clash-mi", "surge", "sing-box"],
+    "keyConsiderations": "下载客户端前必须核对 Apple Silicon (arm64) 与 Intel (x64) 安装包区别；首次开启 TUN 模式需授权系统网络扩展权限。"
+  },
+  {
+    "platformId": "android",
+    "name": "Android",
+    "slug": "android",
+    "architectures": ["arm64-v8a", "armeabi-v7a", "x86_64"],
+    "proxyModes": ["Android VPN Service"],
+    "recommendedClients": ["v2rayng", "flclash", "clash-meta-android", "hiddify", "karing", "clash-mi", "sing-box", "nekobox"],
+    "keyConsiderations": "同一时间系统仅允许一个 VPN Service 运行；安装 NekoBox 需认准官方 GitHub 仓库，切勿下载第三方接管的 Google Play 版本。"
+  },
+  {
+    "platformId": "ios",
+    "name": "iOS / iPadOS",
+    "slug": "ios",
+    "architectures": ["arm64"],
+    "proxyModes": ["NEPacketTunnelProvider (Network Extension)"],
+    "recommendedClients": ["shadowrocket", "stash", "quantumult-x", "surge", "sing-box", "hiddify", "karing", "clash-mi", "streisand", "potatso", "oneclick"],
+    "keyConsiderations": "第三方代理软件通常需使用非中国大陆区 App Store 账号获取，且 Shadowrocket/Stash/Quantumult X/Surge 属于付费或内购应用，实际售价以所在地区为准。"
+  },
+  {
+    "platformId": "linux",
+    "name": "Linux",
+    "slug": "linux",
+    "architectures": ["x86_64", "aarch64 (arm64)"],
+    "proxyModes": ["桌面系统代理", "TUN / TProxy 透明代理"],
+    "recommendedClients": ["clash-verge-rev", "v2rayn", "flclash", "clash-nyanpasu", "hiddify", "karing", "clash-mi", "v2raya", "sing-box"],
+    "keyConsiderations": "需按发行版核对 DEB、RPM 或 AppImage 格式及芯片架构；无桌面环境的服务器/NAS 适合采用 v2rayA Web 控制台或 sing-box 服务。"
+  },
+  {
+    "platformId": "openwrt",
+    "name": "OpenWrt / 软路由",
+    "slug": "openwrt",
+    "architectures": ["x86_64", "aarch64", "armv7", "mips"],
+    "proxyModes": ["TProxy / Redirect / TUN 透明网关"],
+    "recommendedClients": ["openclash", "passwall2", "nikki", "homeproxy", "v2raya"],
+    "keyConsiderations": "必须先核对 OpenWrt 版本、包管理器 (opkg/apk)、防火墙 (fw3 iptables vs fw4 nftables) 与 CPU 架构，如 Nikki 要求 OpenWrt 24.10+。"
+  }
+]

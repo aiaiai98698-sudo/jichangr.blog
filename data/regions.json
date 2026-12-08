@@ -1,0 +1,8 @@
+[
+  { "regionId": "hk", "name": "香港 (HK)", "typicalDelayNote": "华南测试环境下 RTT 常在 15–35ms 区间，但部分跨运营商或非直达链路可达 90–200ms+", "aiCaveat": "OpenAI / Gemini 在香港地区通常受平台地区政策限制（可能仅 APP 或失败），需使用美/日/新等落地节点" },
+  { "regionId": "tw", "name": "台湾 (TW)", "typicalDelayNote": "测试资料显示 RTT 多在 35–180ms 区间", "aiCaveat": "部分测试显示 TW 落地流媒体/YouTube 可能出现地区识别偏差（如识别 GB 或送中）" },
+  { "regionId": "sg", "name": "新加坡 (SG)", "typicalDelayNote": "测试资料显示 RTT 多在 40–150ms 区间", "aiCaveat": "在光速云 8/19 实测中 SG 节点多数可解锁 Gemini 与 OpenAI，但 YouTube 出现部分送中(CN)" },
+  { "regionId": "jp", "name": "日本 (JP)", "typicalDelayNote": "测试资料显示 RTT 多在 50–180ms 区间", "aiCaveat": "AI（OpenAI/Claude）与主流流媒体兼顾度通常较高，具体视原生/商宽 IP 而定" },
+  { "regionId": "us", "name": "美国 (US)", "typicalDelayNote": "跨太平洋物理距离决定 RTT 通常在 120–280ms+", "aiCaveat": "AI 平台与美区流媒体覆盖面较广，延迟虽高于亚太但对异步 AI 对话影响通常可接受" },
+  { "regionId": "eu-other", "name": "欧洲及新兴地区（英/法/德/土/马/泰等）", "typicalDelayNote": "RTT 多高于 180ms（东南亚除外）", "aiCaveat": "适合特定跨区流媒体或低价账号区需求" }
+]

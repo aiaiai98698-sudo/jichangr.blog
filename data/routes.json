@@ -1,0 +1,34 @@
+[
+  {
+    "routeId": "iepl",
+    "name": "IEPL 国际以太网专线",
+    "slug": "iepl",
+    "architectureType": "物理二层内网专线",
+    "keyTraits": "经国内入口中转直达海外落地，不经过公网国际出口，理论上可降低跨境公网丢包与 QoS 干扰，但成本受入口带宽与专线余量制约。",
+    "caveat": "仅凭测速截图无法验证服务商是否真实全线采用 IEPL，需结合服务商公开架构资料与多时段晚高峰观测判断。"
+  },
+  {
+    "routeId": "iplc",
+    "name": "IPLC 国际专线租用电路",
+    "slug": "iplc",
+    "architectureType": "点对点物理/SDH 专线电路",
+    "keyTraits": "端到端固定点对点链路，延迟抖动通常较公网直连更可控。",
+    "caveat": "实际带宽容量与同一节点并发用户数仍决定晚高峰是否拥塞，专线标签不等于永不掉速。"
+  },
+  {
+    "routeId": "bgp-transit",
+    "name": "BGP 多线中转",
+    "slug": "bgp-transit",
+    "architectureType": "国内三网 BGP 入口转发",
+    "keyTraits": "针对电信、联通、移动自动选择较优国内接入点，再转发至海外落地服务器。",
+    "caveat": "若后端仍走公网国际出口，晚高峰依然可能受到骨干网拥塞影响。"
+  },
+  {
+    "routeId": "direct",
+    "name": "公网直连 / 优化直连",
+    "slug": "direct",
+    "architectureType": "客户端直接连接海外落地 IP",
+    "keyTraits": "成本低，适合部分三网精品优化机房（如 CN2 GIA / CMIN2 / 9929），但普通直连在晚高峰易出现高丢包。",
+    "caveat": "对抗 TLS 特征与端口阻断能力高度依赖 VLESS-Reality、Hysteria 2 等现代传输层。"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "historyId": "hist-weifeng-entry",
+    "brandSlug": "weifeng",
+    "brandName": "微风网络",
+    "recordedNote": "旧摘要记录入门约 7元/月（50GB）；现行详细套餐表最小年付为清风 137元/年 100GB/月（折合 11.42元/月）。",
+    "status": "archived_conflict"
+  },
+  {
+    "historyId": "hist-lingmaonet-entry",
+    "brandSlug": "lingmaonet",
+    "brandName": "灵猫网络",
+    "recordedNote": "旧摘要记录月付入门 19元/月；详细套餐表月付 Small 为 25元/150GB，年付小包为 85元/年 45GB/月。",
+    "status": "archived_conflict"
+  },
+  {
+    "historyId": "hist-yinxingren-entry",
+    "brandSlug": "yinxingren",
+    "brandName": "隐形人",
+    "recordedNote": "旧摘要记录 100GB/月；详细套餐表白银纪元为 24元/月 144GB。",
+    "status": "archived_conflict"
+  },
+  {
+    "historyId": "hist-u1s1-onetime",
+    "brandSlug": "u1s1",
+    "brandName": "U1S1",
+    "recordedNote": "旧介绍曾提及 1000GB 一次性套餐，现行详细套餐表未列此档，暂不计入在售方案。",
+    "status": "archived_conflict"
+  },
+  {
+    "historyId": "hist-firefly-20260809",
+    "brandSlug": "firefly",
+    "brandName": "Firefly",
+    "recordedNote": "2026-08-09 历史库保留季付、半年付、年付、两年付、三年付共 20 条补充套餐记录，均标为 historical 不作当前在售。",
+    "status": "historical"
+  },
+  {
+    "historyId": "hist-brands-20260809",
+    "brandSlug": "multiple",
+    "brandName": "宇宙云 / 灵动云 / 浪网 / 边缘节点",
+    "recordedNote": "4 家品牌全部标注为 2026-08-09 历史品牌档案，保留历史价格表作研究溯源，不进入当前在售价格榜。",
+    "status": "historical"
+  }
+]

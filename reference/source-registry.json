@@ -1,0 +1,94 @@
+{
+  "generatedAt": "2026-12-08T18:18:00+08:00",
+  "textSources": [
+    {
+      "sourceId": "src-gsy-main",
+      "fileName": "主推光速云品牌信息.txt",
+      "originPath": "<local-source-archive>/机场品牌信息/主推光速云品牌信息.txt",
+      "lines": 76,
+      "type": "user_supplied",
+      "summary": "第一主推光速云的基础运营信息、4档核心套餐、节点覆盖、推广链接与优惠码 AMM。"
+    },
+    {
+      "sourceId": "src-brand-list",
+      "fileName": "推广机场品牌清单.txt",
+      "originPath": "<local-source-archive>/机场品牌信息/推广机场品牌清单.txt",
+      "lines": 1538,
+      "type": "user_supplied",
+      "summary": "33家品牌档案、225+原始套餐记录、2026-10-19文字测速、推广链接及冲突备注。"
+    },
+    {
+      "sourceId": "src-clients",
+      "fileName": "第三方代理客户端.txt",
+      "originPath": "<local-source-archive>/机场品牌信息/第三方代理客户端.txt",
+      "lines": 107,
+      "type": "user_supplied",
+      "summary": "Windows、Android、iOS/iPad、macOS、Linux、OpenWrt六大平台24款客户端定位与维护提示。"
+    },
+    {
+      "sourceId": "src-matrix",
+      "fileName": "内容矩阵.txt",
+      "originPath": "<local-source-archive>/机场品牌信息/内容矩阵.txt",
+      "lines": 178,
+      "type": "specification",
+      "summary": "品牌库字段、SEO/GEO/AEO策略与内部链接矩阵规范（Astro要求已按V13.0转为VitePress）。"
+    },
+    {
+      "sourceId": "src-chart-style",
+      "fileName": "机场品牌图表样式.txt",
+      "originPath": "<local-source-archive>/机场品牌信息/机场品牌图表样式.txt",
+      "lines": 106,
+      "type": "design_reference",
+      "summary": "Network Observatory深海墨数据报告设计规范（示例数值不作为真实测试证据）。"
+    },
+    {
+      "sourceId": "src-v2-readme",
+      "fileName": "README_16个机场测速实测资料_最新版.txt",
+      "originPath": "<local-source-archive>/机场测速实测资料包_2026-08-11_发布整理版_V2/README_16个机场测速实测资料_最新版.txt",
+      "lines": 206,
+      "type": "evidence_manifest",
+      "summary": "2026-08-11批次16张测速图使用规则、数据状态分类与局限约束。"
+    },
+    {
+      "sourceId": "src-v2-manifest",
+      "fileName": "speedtest-manifest.json",
+      "originPath": "<local-source-archive>/机场测速实测资料包_2026-08-11_发布整理版_V2/speedtest-manifest.json",
+      "lines": 153,
+      "type": "evidence_manifest",
+      "summary": "16张2026-08-11测速截图时间戳、工具系列、协议与日期置信度清单。"
+    }
+  ],
+  "imageBatches": [
+    {
+      "batchId": "2026-08-11",
+      "count": 16,
+      "dimensions": "1122x1402",
+      "format": "PNG",
+      "toolFamilies": ["MAI-TEST-BOT 2.0.0-dev (14张)", "main 4.3.3 (696) / miaosu 4.7.0 (A11-32) (快狸、宇宙云)"],
+      "reviewStatus": "review-required"
+    },
+    {
+      "batchId": "2026-07",
+      "count": 3,
+      "files": [
+        "微风-节点测速实测.png (2091x3192, 2026-07-19 18:38:20 CST, VLESS, 50节点)",
+        "无忧链接.jpg (870x1280, 2026-07-18 21:40:48 CST, VLESS, 50节点)",
+        "无忧链接2.jpg (789x1280, 2026-07-18 21:47:23 CST, VLESS御三家流媒体解锁, 50节点)"
+      ],
+      "reviewStatus": "review-required"
+    },
+    {
+      "batchId": "2026-08-19",
+      "count": 5,
+      "brand": "光速云",
+      "files": [
+        "photo_2026-08-19_12-13-01.jpg (长沙电信 2Gbps 6线程 SS 62节点)",
+        "photo_2026-08-19_12-13-50.jpg (广西移动 2Gbps 6线程 SS 62节点)",
+        "photo_2026-08-19_12-13-58.jpg (河北联通 2Gbps 6线程 SS 62节点)",
+        "photo_2026-08-19_12-18-40.jpg (珠海联通 9Gbps 单线程 VLESS+AnyTLS 70节点基础流媒体解锁)",
+        "photo_2026-08-19_12-20-10.jpg (珠海联通 9Gbps 单线程 VLESS 70节点测速)"
+      ],
+      "reviewStatus": "review-required"
+    }
+  ]
+}

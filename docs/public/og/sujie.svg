@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif">
+  <rect width="1200" height="630" fill="#FAFCFD"/>
+  <circle cx="1060" cy="110" r="240" fill="#EAF4F6"/>
+  <circle cx="140" cy="560" r="180" fill="#FFF2ED"/>
+  <rect x="48" y="48" width="1104" height="534" rx="28" fill="#FFFFFF" stroke="#D6E4E9" stroke-width="2"/>
+
+  <!-- Top bar -->
+  <rect x="88" y="88" width="54" height="54" rx="14" fill="#176C83"/>
+  <text x="115" y="126" text-anchor="middle" fill="#FFFFFF" font-size="30" font-weight="800">R</text>
+  <text x="158" y="114" fill="#183A46" font-size="22" font-weight="800">机场融 JichangR</text>
+  <text x="158" y="138" fill="#59747C" font-size="14">https://jichangr.blog · 融合兼容性与客观数据评测</text>
+
+  <rect x="842" y="94" width="268" height="42" rx="21" fill="#183A46"/>
+  <text x="976" y="121" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="700">商业展示序列 #07</text>
+
+  <!-- Main Brand Name -->
+  <text x="88" y="246" fill="#183A46" font-size="60" font-weight="800">速界 深度审计档案</text>
+  <text x="88" y="294" fill="#59747C" font-size="24">建档年份：2024 ｜ 线路：IEPL专线</text>
+
+  <!-- 3 Bento Info Cards -->
+  <rect x="88" y="346" width="324" height="148" rx="18" fill="#FAFCFD" stroke="#D6E4E9" stroke-width="1.5"/>
+  <text x="114" y="384" fill="#59747C" font-size="16" font-weight="600">价格与档案完整度</text>
+  <text x="114" y="432" fill="#176C83" font-size="24" font-weight="800">仅入门规格（缺完整价格表）</text>
+  <text x="114" y="468" fill="#59747C" font-size="14">不虚构推算全年总额</text>
+
+  <rect x="438" y="346" width="340" height="148" rx="18" fill="#FAFCFD" stroke="#D6E4E9" stroke-width="1.5"/>
+  <text x="464" y="384" fill="#59747C" font-size="16" font-weight="600">跨平台客户端兼容政策</text>
+  <text x="464" y="432" fill="#183A46" font-size="23" font-weight="800">支持 Clash / 第三方订阅</text>
+  <text x="464" y="468" fill="#59747C" font-size="14">协议：VLESS / Shadowsocks（8/11测速图可见）</text>
+
+  <rect x="804" y="346" width="308" height="148" rx="18" fill="#152831"/>
+  <text x="830" y="384" fill="#9BC3CF" font-size="16" font-weight="600">原始只读测速图库</text>
+  <text x="830" y="436" fill="#FFFFFF" font-size="36" font-weight="800">1 张原图在库</text>
+  <text x="830" y="468" fill="#9BC3CF" font-size="14">实测采样如实披露 · 不刷虚假排行</text>
+
+  <text x="88" y="546" fill="#59747C" font-size="16">数据核验基准：2026-12-08 · 客观透明披露冲突与适用边界</text>
+</svg>

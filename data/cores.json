@@ -1,0 +1,32 @@
+[
+  {
+    "coreId": "mihomo",
+    "name": "Mihomo (原 Clash.Meta)",
+    "slug": "mihomo",
+    "maintainer": "MetaCubeX",
+    "supportedProtocols": ["Shadowsocks", "VMess", "VLESS", "Trojan", "Hysteria 2", "TUIC", "AnyTLS (新版)"],
+    "configFormat": "Clash YAML",
+    "representativeClients": ["Clash Verge Rev", "FlClash", "Clash Nyanpasu", "Clash Mi", "Clash Meta for Android", "OpenClash", "Nikki"],
+    "note": "目前桌面端与 Clash 生态事实标准内核，弥补了原版 Clash 不支持 VLESS 与 Hysteria 2 的缺口。"
+  },
+  {
+    "coreId": "sing-box",
+    "name": "sing-box",
+    "slug": "sing-box",
+    "maintainer": "SagerNet",
+    "supportedProtocols": ["VLESS", "VMess", "Trojan", "Shadowsocks", "Hysteria 2", "TUIC", "AnyTLS", "WireGuard"],
+    "configFormat": "sing-box JSON",
+    "representativeClients": ["sing-box (SFA/SFI/SFM)", "Hiddify", "Karing", "NekoBox", "PassWall2", "HomeProxy", "v2rayN"],
+    "note": "模块化通用代理平台，跨平台性能优秀且新协议支持速度极快，部分封装客户端（如 Karing/Hiddify）可自动转换 Clash 订阅。"
+  },
+  {
+    "coreId": "xray",
+    "name": "Xray-core",
+    "slug": "xray",
+    "maintainer": "XTLS",
+    "supportedProtocols": ["VLESS", "VMess", "Trojan", "Shadowsocks"],
+    "configFormat": "Xray JSON / Base64 URI 节点列表",
+    "representativeClients": ["v2rayN", "v2rayNG", "Streisand", "v2rayA", "PassWall2"],
+    "note": "VLESS 与 XTLS-Reality 协议的原生发源内核，适合直接导入 Base64 订阅或单节点分享链接。"
+  }
+]

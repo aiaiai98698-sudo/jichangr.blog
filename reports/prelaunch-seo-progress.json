@@ -1,0 +1,24 @@
+{
+  "project": "机场融 JichangR",
+  "domain": "https://jichangr.blog",
+  "domainSource": "docs/.vitepress/config/site.ts -> SITE_CONFIG.domain",
+  "stage": "awaiting-deployment",
+  "localChecks": "local-pass",
+  "onlineChecks": "blocked (local dev preview only; production domain deployment not authorized)",
+  "platformChecks": "not-run (awaiting domain DNS & Search Console/Webmaster verification tokens)",
+  "lastUpdated": "2026-12-08",
+  "metrics": {
+    "domain": "https://jichangr.blog",
+    "indexable": false,
+    "totalHtmlPages": 207,
+    "sitemapUrls": 206,
+    "canonicalErrors": 0,
+    "brokenAffOutlinks": 0,
+    "brokenExternalLinkify": 0,
+    "faqMismatches": 0,
+    "imgMissingAlt": 0,
+    "imgMissingDim": 0,
+    "schemaErrors": 0,
+    "totalBlockers": 0
+  }
+}

@@ -1,0 +1,100 @@
+/* Fusion Network Observatory — 深海墨实验室专业数据面板 */
+
+.fc-observatory {
+  background: var(--fc-observatory);
+  color: var(--fc-observatory-text);
+  border: 1px solid var(--fc-observatory-border);
+  border-radius: var(--fc-radius-lg);
+  padding: 24px;
+  margin: 22px 0;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+.fc-observatory-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  border-bottom: 1px solid var(--fc-observatory-border);
+  padding-bottom: 14px;
+  margin-bottom: 18px;
+}
+
+.fc-observatory-title {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.fc-observatory-meta {
+  font-size: 12.5px;
+  color: #9EB9C4;
+  margin-top: 4px;
+}
+
+.fc-obs-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(23, 108, 131, 0.28);
+  color: #8DE0F5;
+  border: 1px solid rgba(141, 224, 245, 0.25);
+}
+
+.fc-obs-badge.is-warn {
+  background: rgba(235, 141, 110, 0.18);
+  color: #F9B8A3;
+  border-color: rgba(235, 141, 110, 0.35);
+}
+
+.fc-obs-bar-row {
+  display: grid;
+  grid-template-columns: 90px minmax(0, 1fr) 150px;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+}
+
+.fc-obs-bar-track {
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+}
+
+.fc-obs-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #176C83, #42B9D6);
+}
+
+.fc-obs-caveat {
+  margin-top: 14px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--fc-observatory-border);
+  font-size: 12.5px;
+  color: #B4CBD4;
+}
+
+@media (max-width: 640px) {
+  .fc-observatory {
+    padding: 16px;
+  }
+  .fc-obs-bar-row {
+    grid-template-columns: 70px minmax(0, 1fr) 115px;
+    gap: 8px;
+    font-size: 12.5px;
+  }
+}
